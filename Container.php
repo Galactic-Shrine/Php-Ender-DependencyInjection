@@ -39,6 +39,13 @@ final class Container
         unset($this->Instances[$Id]);
     }
 
+    /** Explicit service cleanup for dynamically scoped integrations. */
+    public function Remove(string $Id): void
+    {
+        $this->AssertId($Id);
+        unset($this->Factories[$Id], $this->Instances[$Id], $this->Aliases[$Id]);
+    }
+
     public function Alias(string $Alias, string $Target): void
     {
         $this->AssertId($Alias);
