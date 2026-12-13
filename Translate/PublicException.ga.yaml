@@ -1,0 +1,7 @@
+ender.container.circular_service: "Is spleáchas ciorclach é seirbhísí."
+ender.container.circular_alias: "Is timthriall é ailiasanna seirbhíse."
+ender.container.service_id_empty: "Tá aitheantóir seirbhíse ag teastáil."
+ender.container.service_missing: "Níl an tseirbhís iarrtha ar fáil."
+ender.container.autowire_missing: "Éilíonn spleáchas tógálaí chumraíocht follasach."
+ender.container.autowire_ambiguous: "Seirbhísí il mheaitseáil spleáchas tógálaí."
+ender.container.autowire_type_mismatch: "Tá seirbhís cumraithe ag luí leis an gcineál is gá."

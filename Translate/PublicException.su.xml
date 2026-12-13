@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Layanan mangrupikeun hiji ketergantungan sirkular.</text>
+  <text key="ender.container.circular_alias">Diwangun ku hiji siklus.</text>
+  <text key="ender.container.service_id_empty">Anjeun kudu hiji identitas jasa.</text>
+  <text key="ender.container.service_missing">Layanan anu diminta teu tersedia.</text>
+  <text key="ender.container.autowire_missing">A konstruktor dependence kudu konfigurasi eksplisit.</text>
+  <text key="ender.container.autowire_ambiguous">Multi-service cocok hiji dependensi konstruktor.</text>
+  <text key="ender.container.autowire_type_mismatch">Layanan konfiguran teu kompatibel jeung tipe nu dikehendaki.</text>
+</translations>

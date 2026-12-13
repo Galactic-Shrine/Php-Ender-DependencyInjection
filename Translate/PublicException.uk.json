@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Послуги формують кругову залежність.",
+  "ender.container.circular_alias": "Сервіс алюзії формує цикл.",
+  "ender.container.service_id_empty": "Необхідний ідентифікатор сервісу.",
+  "ender.container.service_missing": "Послуга, що вимагається, є недоступною.",
+  "ender.container.autowire_missing": "Конструкторська залежність вимагає чіткої конфігурації.",
+  "ender.container.autowire_ambiguous": "Кілька послуг, які відповідають конструктивній залежності.",
+  "ender.container.autowire_type_mismatch": "Настрочена послуга несумісна з необхідним типом."
+}

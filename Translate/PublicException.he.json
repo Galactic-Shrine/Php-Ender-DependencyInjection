@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "שירותים יוצרים תלות מעגלית.",
+  "ender.container.circular_alias": "שירותים יוצרים מחזור.",
+  "ender.container.service_id_empty": "מזהה שירות נדרש.",
+  "ender.container.service_missing": "השירות המבוקש אינו זמין.",
+  "ender.container.autowire_missing": "תלות בונה דורשת תצורה מפורשת.",
+  "ender.container.autowire_ambiguous": "שירותים מרובים להתאים תלות בונה.",
+  "ender.container.autowire_type_mismatch": "שירות מוגדר אינו תואם לסוג הנדרש שלו."
+}

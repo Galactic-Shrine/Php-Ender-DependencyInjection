@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Is spleáchas ciorclach é seirbhísí.</text>
+  <text key="ender.container.circular_alias">Is timthriall é ailiasanna seirbhíse.</text>
+  <text key="ender.container.service_id_empty">Tá aitheantóir seirbhíse ag teastáil.</text>
+  <text key="ender.container.service_missing">Níl an tseirbhís iarrtha ar fáil.</text>
+  <text key="ender.container.autowire_missing">Éilíonn spleáchas tógálaí chumraíocht follasach.</text>
+  <text key="ender.container.autowire_ambiguous">Seirbhísí il mheaitseáil spleáchas tógálaí.</text>
+  <text key="ender.container.autowire_type_mismatch">Tá seirbhís cumraithe ag luí leis an gcineál is gá.</text>
+</translations>

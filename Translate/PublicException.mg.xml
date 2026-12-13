@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Ny fanompoana dia mifototra amin&#x27;ny fametrahana tsirairay.</text>
+  <text key="ender.container.circular_alias">Ny fifanarahana amin&#x27;ny fifanarahana dia mamorona tsirairay.</text>
+  <text key="ender.container.service_id_empty">Tsy ilaina ny fametrahana ny tolotra.</text>
+  <text key="ender.container.service_missing">Ny tolotra voatery dia tsy azo atao.</text>
+  <text key="ender.container.autowire_missing">Ny fametrahana ny fametrahana dia mila fametrahana mazava.</text>
+  <text key="ender.container.autowire_ambiguous">Ny tolotra maro dia mifanaraka amin&#x27;ny fametrahana ny fiarovana.</text>
+  <text key="ender.container.autowire_type_mismatch">Ny tolotra voafetra dia tsy mifanaraka amin&#x27;ny endriny voafetra.</text>
+</translations>

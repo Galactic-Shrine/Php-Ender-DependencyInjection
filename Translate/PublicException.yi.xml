@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">עס איז אַ מעגל סלע.</text>
+  <text key="ender.container.circular_alias">סאַוואַז איז סאַוואַז סאַוואַז.</text>
+  <text key="ender.container.service_id_empty">די שירות זין איז צורך.</text>
+  <text key="ender.container.service_missing">די שירות אין די זמין.</text>
+  <text key="ender.container.autowire_missing">אַ באָצוואַנאַטיש אַ באָצוואַנאַטיש אַ באָצוואַנאַטיש אַ באָצוואַנאַטיש.</text>
+  <text key="ender.container.autowire_ambiguous">ס&#x27;איז דא א ס&#x27;איז דא ס&#x27;איז דא ס&#x27;איז דא ס&#x27;איז דא ס&#x27;איז דא ס&#x27;איז דא ס&#x27;איז דא ס&#x27;איז דא ס&#x27;איז דא ס&#x27;איז דא ס&#x27;איז דא ס&#x27;איז דא ס&#x27;איז דא.</text>
+  <text key="ender.container.autowire_type_mismatch">עס איז געפירט אַ שירות איז אינטראקטיבי צו די דרישה סוג.</text>
+</translations>

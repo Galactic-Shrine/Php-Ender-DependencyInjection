@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Tjenester udgør en cirkulær afhængighed.",
+  "ender.container.circular_alias": "Service aliaser danner en cyklus.",
+  "ender.container.service_id_empty": "Der kræves en tjenesteidentifikator.",
+  "ender.container.service_missing": "Den ønskede service er ikke tilgængelig.",
+  "ender.container.autowire_missing": "En bygherre afhængighed kræver eksplicit konfiguration.",
+  "ender.container.autowire_ambiguous": "Flere tjenester matcher en bygherre afhængighed.",
+  "ender.container.autowire_type_mismatch": "En konfigureret tjeneste er uforenelig med den ønskede type."
+}

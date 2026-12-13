@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "De tsjinst vormt in cirkulêre dependency.",
+  "ender.container.circular_alias": "Service Aliases fûn in cyklus.",
+  "ender.container.service_id_empty": "De tsjinst identifikaasje is vereist.",
+  "ender.container.service_missing": "De oanbiede tsjinst is noch oanbod.",
+  "ender.container.autowire_missing": "In konstruksje dependency krekt explicite konfiguraasje.",
+  "ender.container.autowire_ambiguous": "Multiple diensten match a constructor dependency.",
+  "ender.container.autowire_type_mismatch": "In konfigurearre tsjinst is incompatible mei it vereiste type."
+}

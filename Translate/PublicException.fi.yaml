@@ -1,0 +1,7 @@
+ender.container.circular_service: "Palvelut muodostavat pyöreän riippuvuuden."
+ender.container.circular_alias: "Palvelunimitykset muodostavat syklin."
+ender.container.service_id_empty: "Palvelun tunniste vaaditaan."
+ender.container.service_missing: "Pyydettyä palvelua ei ole saatavilla."
+ender.container.autowire_missing: "Rakentajariippuvuus edellyttää selkeää konfiguraatiota."
+ender.container.autowire_ambiguous: "Useat palvelut vastaavat rakentajariippuvuutta."
+ender.container.autowire_type_mismatch: "Konfiguroitu palvelu on yhteensopimaton vaaditun tyypin kanssa."

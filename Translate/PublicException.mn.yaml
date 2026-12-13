@@ -1,0 +1,7 @@
+ender.container.circular_service: "үйлчилгээ нь циркулярно уусан байх болно."
+ender.container.circular_alias: "үйлчилгээний алиас нь цикл бий болгодог."
+ender.container.service_id_empty: "Үнэгүй үйлчилгээний идентификатор хэрэгтэй."
+ender.container.service_missing: "Загвартай үйлчилгээ хангахгүй."
+ender.container.autowire_missing: "Конструкторын арилжаа нь explicit configuration шаарддаг."
+ender.container.autowire_ambiguous: "Олон үйлчилгээ нь constructor-ийн хэрэгцээтэй байдаг."
+ender.container.autowire_type_mismatch: "Конфигурируулсан үйлчилгээ нь тэдний шаардлагагүй төрөл нь суулгах болно."

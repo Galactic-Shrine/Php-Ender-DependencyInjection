@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ast" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.container.circular_service" xml:space="preserve"><source>Services form a circular dependency.</source><target>Los servicios formen una dependencia circular.</target></trans-unit>
+      <trans-unit id="ender.container.circular_alias" xml:space="preserve"><source>Service aliases form a cycle.</source><target>El serviciu aliaes forma un ciclu.</target></trans-unit>
+      <trans-unit id="ender.container.service_id_empty" xml:space="preserve"><source>A service identifier is required.</source><target>Un identificador de serviciu ye necesariu.</target></trans-unit>
+      <trans-unit id="ender.container.service_missing" xml:space="preserve"><source>The requested service is unavailable.</source><target>El serviciu solicitáu nun ye disponible.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_missing" xml:space="preserve"><source>A constructor dependency requires explicit configuration.</source><target>Una dependencia constructora requieren una configuración explícita.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_ambiguous" xml:space="preserve"><source>Multiple services match a constructor dependency.</source><target>La variedá de servicios coincide con una dependencia constructora.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_type_mismatch" xml:space="preserve"><source>A configured service is incompatible with its required type.</source><target>Un serviciu configuráu ye incompatible col so tipu necesariu.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

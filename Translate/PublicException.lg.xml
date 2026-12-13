@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Tuba, Tuba, Tuba.</text>
+  <text key="ender.container.circular_alias">Service aliases, a tsiklu.</text>
+  <text key="ender.container.service_id_empty">Wagagagagagagagagagagagagagagagagag</text>
+  <text key="ender.container.service_missing">The service is unavailable.</text>
+  <text key="ender.container.autowire_missing">A-constructor dependency ku ku ku ku ku ku.</text>
+  <text key="ender.container.autowire_type_mismatch">A a a a a a a a a a a a a a a a a a a a a a a a a a a a a</text>
+</translations>

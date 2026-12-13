@@ -1,0 +1,7 @@
+ender.container.circular_service: "Os serviços formam uma dependência circular."
+ender.container.circular_alias: "Os aliases de serviço formam um ciclo."
+ender.container.service_id_empty: "É necessário um identificador de serviço."
+ender.container.service_missing: "O serviço solicitado não está disponível."
+ender.container.autowire_missing: "Uma dependência do construtor requer uma configuração explícita."
+ender.container.autowire_ambiguous: "Vários serviços correspondem a uma dependência do construtor."
+ender.container.autowire_type_mismatch: "Um serviço configurado é incompatível com o seu tipo necessário."

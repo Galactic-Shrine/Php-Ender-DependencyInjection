@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Οι υπηρεσίες αποτελούν μια κυκλική εξάρτηση.</text>
+  <text key="ender.container.circular_alias">Τα ψευδώνυμα υπηρεσίας σχηματίζουν έναν κύκλο.</text>
+  <text key="ender.container.service_id_empty">Απαιτείται αναγνωριστικό υπηρεσίας.</text>
+  <text key="ender.container.service_missing">Η ζητούμενη υπηρεσία δεν είναι διαθέσιμη.</text>
+  <text key="ender.container.autowire_missing">Η εξάρτηση ενός κατασκευαστή απαιτεί ρητή διαμόρφωση.</text>
+  <text key="ender.container.autowire_ambiguous">Οι πολλαπλές υπηρεσίες ταιριάζουν με την εξάρτηση του κατασκευαστή.</text>
+  <text key="ender.container.autowire_type_mismatch">Μια διαμορφωμένη υπηρεσία είναι ασυμβίβαστη με τον απαιτούμενο τύπο της.</text>
+</translations>

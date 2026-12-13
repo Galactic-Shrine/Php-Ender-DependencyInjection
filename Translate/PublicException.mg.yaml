@@ -1,0 +1,7 @@
+ender.container.circular_service: "Ny fanompoana dia mifototra amin'ny fametrahana tsirairay."
+ender.container.circular_alias: "Ny fifanarahana amin'ny fifanarahana dia mamorona tsirairay."
+ender.container.service_id_empty: "Tsy ilaina ny fametrahana ny tolotra."
+ender.container.service_missing: "Ny tolotra voatery dia tsy azo atao."
+ender.container.autowire_missing: "Ny fametrahana ny fametrahana dia mila fametrahana mazava."
+ender.container.autowire_ambiguous: "Ny tolotra maro dia mifanaraka amin'ny fametrahana ny fiarovana."
+ender.container.autowire_type_mismatch: "Ny tolotra voafetra dia tsy mifanaraka amin'ny endriny voafetra."

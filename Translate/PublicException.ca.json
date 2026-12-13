@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Els serveis formen una dependència circular.",
+  "ender.container.circular_alias": "Els àlies del servei formen un cicle.",
+  "ender.container.service_id_empty": "Es requereix un identificador de servei.",
+  "ender.container.service_missing": "El servei sol· licitat no està disponible.",
+  "ender.container.autowire_missing": "Una dependència constructora requereix configuració explícita.",
+  "ender.container.autowire_ambiguous": "Múltiples serveis coincideixen amb una dependència constructora.",
+  "ender.container.autowire_type_mismatch": "Un servei configurat és incompatible amb el seu tipus requerit."
+}

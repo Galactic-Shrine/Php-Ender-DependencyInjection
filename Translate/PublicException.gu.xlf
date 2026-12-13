@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="gu" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.container.circular_service" xml:space="preserve"><source>Services form a circular dependency.</source><target>સેન્ટ્રલ સેન્ટ્રલ સેન્ટ્રલ સેન્ટ્રલ સેન્ટ્રલ</target></trans-unit>
+      <trans-unit id="ender.container.circular_alias" xml:space="preserve"><source>Service aliases form a cycle.</source><target>એરપોર્ટ એરપોર્ટ એરપોર્ટ એરપોર્ટ એરપોર્ટ.</target></trans-unit>
+      <trans-unit id="ender.container.service_id_empty" xml:space="preserve"><source>A service identifier is required.</source><target>સેક્રેટરી એન્જિનની જરૂર છે.</target></trans-unit>
+      <trans-unit id="ender.container.service_missing" xml:space="preserve"><source>The requested service is unavailable.</source><target>કાયદામાં કાયદામાં કાયદામાં કાયદામાં કાયદામાં કાયદામાં કાયદામાં કાયદામાં કાયદામાં કાયદામાં કાયદામાં છે.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_missing" xml:space="preserve"><source>A constructor dependency requires explicit configuration.</source><target>બ્રહ્માંડ કૉંગ્રેસના પ્રવાસીઓના પ્રવાસીઓના પ્રવાસીઓના પ્રવાસીઓના પ્રવાસીઓના પ્રવાસીઓના પ્રવાસીઓના પ્રવાસીઓના પ્રવાસીઓના પ્રવાસીઓના પ્રવાસીઓના પ્રવાસીઓના પ્રવાસીઓના પ્રવાસીઓના પ્રવાસીઓ.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_ambiguous" xml:space="preserve"><source>Multiple services match a constructor dependency.</source><target>Multiple services match a constructor dependency એશિયાના વિકાસના સંદર્ભમાં પ્રવેશ થાય છે.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_type_mismatch" xml:space="preserve"><source>A configured service is incompatible with its required type.</source><target>કૉંગ્રેસના આંકડા મુજબ, કૉંગ્રેસના આંકડા મુજબ, કૉંગ્રેસના આંકડા મુજબ, કૉંગ્રેસના આંકડા મુજબ, કૉંગ્રેસના આંકડા મુજબ, કૉંગ્રેસના આંકડા મુજબ, કૉંગ્રેસના આંકડા મુજબ, કૉંગ્રેસના આંકડા મુજબ, કૉંગ્રેસના આંકડા મુજબ, કૉંગ્રેસના આંકડા મુજબ.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">خدمات یک وابستگی دایره ای را تشکیل می دهند.</text>
+  <text key="ender.container.circular_alias">سرویس aliaes یک چرخه را تشکیل می دهد.</text>
+  <text key="ender.container.service_id_empty">یک شناسه خدمات مورد نیاز است.</text>
+  <text key="ender.container.service_missing">خدمات درخواست شده در دسترس نیست.</text>
+  <text key="ender.container.autowire_missing">وابستگی سازنده نیاز به پیکربندی صریح دارد.</text>
+  <text key="ender.container.autowire_ambiguous">خدمات متعدد با یک وابستگی سازنده مطابقت دارد.</text>
+  <text key="ender.container.autowire_type_mismatch">یک سرویس پیکربندی شده با نوع مورد نیاز آن ناسازگار است.</text>
+</translations>

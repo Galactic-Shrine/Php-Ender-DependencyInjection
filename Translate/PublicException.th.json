@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "หน่วยงานบริการสร้างความสัมพันธ์แบบวงกลม",
+  "ender.container.circular_alias": "นามแฝงบริการประกอบเป็นวงจร",
+  "ender.container.service_id_empty": "ต้องการตัวระบุบริการ",
+  "ender.container.service_missing": "ไม่มีบริการที่ร้องขอมา",
+  "ender.container.autowire_missing": "การเชื่อมโยงของสิ่งอํานวยความสะดวก ต้องการการปรับแต่งโดยตรง",
+  "ender.container.autowire_ambiguous": "บริการหลายรายการตรงกับสิ่งเชื่อมโยงของสิ่งก่อสร้าง",
+  "ender.container.autowire_type_mismatch": "บริการที่ปรับแต่งแล้วไม่เข้ากันกับชนิดของมัน"
+}

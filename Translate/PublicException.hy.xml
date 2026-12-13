@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Աշխատանքը կպատասխանի մի փոփոխական հարաբերություններ։</text>
+  <text key="ender.container.circular_alias">Աշխատանքային միավորները կպատասխանեն մի քայլը։</text>
+  <text key="ender.container.service_id_empty">Աշխատանքային մանրամասները անհրաժեշտ են.</text>
+  <text key="ender.container.service_missing">Մարկոսյանը ցավով նշում է, որ Թուրքիայում ապրող հայաստանցի ծնողները չեն ցանկանում, որ իրենց զավակները հայկական դպրոցներ ունենան:</text>
+  <text key="ender.container.autowire_missing">Մարկոսյանը ցավով նշում է, որ Թուրքիայում ապրող հայաստանցի ծնողները չեն ցանկանում, որ իրենց զավակները հայկական դպրոցներ հաճախեն.</text>
+  <text key="ender.container.autowire_ambiguous">Ավելի շատ աշխատանքի միավորում է հաճախորդի հաճախորդության.</text>
+  <text key="ender.container.autowire_type_mismatch">Հիմնական հոդված՝ Համագործակցությունը չպետք է համաձայն լինի իր անհրաժեշտ տեսակի հետ:</text>
+</translations>

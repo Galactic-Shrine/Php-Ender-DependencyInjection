@@ -1,0 +1,7 @@
+ender.container.circular_service: "خدمات یک وابستگی دایره ای را تشکیل می دهند."
+ender.container.circular_alias: "سرویس aliaes یک چرخه را تشکیل می دهد."
+ender.container.service_id_empty: "یک شناسه خدمات مورد نیاز است."
+ender.container.service_missing: "خدمات درخواست شده در دسترس نیست."
+ender.container.autowire_missing: "وابستگی سازنده نیاز به پیکربندی صریح دارد."
+ender.container.autowire_ambiguous: "خدمات متعدد با یک وابستگی سازنده مطابقت دارد."
+ender.container.autowire_type_mismatch: "یک سرویس پیکربندی شده با نوع مورد نیاز آن ناسازگار است."

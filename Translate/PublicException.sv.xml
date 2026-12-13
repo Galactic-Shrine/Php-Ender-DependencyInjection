@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Tjänster bildar ett cirkulärt beroende.</text>
+  <text key="ender.container.circular_alias">Service aliases bildar en cykel.</text>
+  <text key="ender.container.service_id_empty">En serviceidentifierare krävs.</text>
+  <text key="ender.container.service_missing">Den begärda tjänsten är otillgänglig.</text>
+  <text key="ender.container.autowire_missing">En konstruktionsberoende kräver explicit konfiguration.</text>
+  <text key="ender.container.autowire_ambiguous">Flera tjänster matchar ett konstruktörsberoende.</text>
+  <text key="ender.container.autowire_type_mismatch">En konfigurerad tjänst är oförenlig med den typ som krävs.</text>
+</translations>

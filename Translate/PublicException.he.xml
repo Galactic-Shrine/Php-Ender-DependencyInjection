@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">שירותים יוצרים תלות מעגלית.</text>
+  <text key="ender.container.circular_alias">שירותים יוצרים מחזור.</text>
+  <text key="ender.container.service_id_empty">מזהה שירות נדרש.</text>
+  <text key="ender.container.service_missing">השירות המבוקש אינו זמין.</text>
+  <text key="ender.container.autowire_missing">תלות בונה דורשת תצורה מפורשת.</text>
+  <text key="ender.container.autowire_ambiguous">שירותים מרובים להתאים תלות בונה.</text>
+  <text key="ender.container.autowire_type_mismatch">שירות מוגדר אינו תואם לסוג הנדרש שלו.</text>
+</translations>

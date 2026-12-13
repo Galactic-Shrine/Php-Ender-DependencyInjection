@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Zerbitzuek mendekotasun zirkularra osatzen dute.</text>
+  <text key="ender.container.circular_alias">Zerbitzu-aliasek ziklo bat osatzen dute.</text>
+  <text key="ender.container.service_id_empty">Zerbitzu-identifikatzaile bat behar da.</text>
+  <text key="ender.container.service_missing">Eskatutako zerbitzua ez dago eskuragarri.</text>
+  <text key="ender.container.autowire_missing">Konstruktorearen mendekotasunak konfigurazio zehatza eskatzen du.</text>
+  <text key="ender.container.autowire_ambiguous">Hainbat zerbitzuk bat egiten dute konstruktorearen mendekotasunarekin.</text>
+  <text key="ender.container.autowire_type_mismatch">Konfiguratutako zerbitzua ez da bateragarria behar den motarekin.</text>
+</translations>

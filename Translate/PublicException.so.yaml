@@ -1,0 +1,7 @@
+ender.container.circular_service: "Qalabka waa mid ka mid ah ee qarkular ah."
+ender.container.circular_alias: "Xalabka ah oo ay ku saabsan ee cycle."
+ender.container.service_id_empty: "Haku waa mid ka mid ka mid ka mid ka mid ka mid."
+ender.container.service_missing: "Haku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir."
+ender.container.autowire_missing: "Waxaa la soo xiriir oo la soo xiriir oo la soo xiriir oo la soo xiriir oo la soo xiriir oo la soo xiriir."
+ender.container.autowire_ambiguous: "Maqaalka ah ayaa la soo saarka ah ee constructor."
+ender.container.autowire_type_mismatch: "Haku soo xiriir waa in ay in ka mid ah oo ay in ka mid ah oo ka mid ah oo ka mid ah."

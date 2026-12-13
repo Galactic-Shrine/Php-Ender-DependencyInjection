@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Tango ya Tango ya Tango ya Tango.</text>
+  <text key="ender.container.circular_alias">Servis Aliases na makolinhot.</text>
+  <text key="ender.container.service_id_empty">Penza ya Service ID.</text>
+  <text key="ender.container.service_missing">Tango ya Tango ya Tango ya Tango ya Tango ya Tango</text>
+  <text key="ender.container.autowire_missing">Moko ya moko ya moko ya moko ya moko ya moko ya moko</text>
+  <text key="ender.container.autowire_ambiguous">Multiple services matisa a constructor dependency.</text>
+  <text key="ender.container.autowire_type_mismatch">Tango ya Tango ya Tango ya Tango ya Tango ya Tango ya Tango</text>
+</translations>

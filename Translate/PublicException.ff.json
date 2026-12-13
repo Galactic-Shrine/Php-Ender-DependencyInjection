@@ -1,0 +1,8 @@
+{
+  "ender.container.circular_service": "Service, a Circular Dependency.",
+  "ender.container.circular_alias": "Service Aliases، a ciklus.",
+  "ender.container.service_id_empty": "Service ID: Do.",
+  "ender.container.service_missing": "Hunde-Hunde-Hunde-Hunde-Hunde",
+  "ender.container.autowire_missing": "Konstruktor-dependence، a، a، a، a، a، a، a.",
+  "ender.container.autowire_type_mismatch": "a) A service configured is incompatible with its required type. – A service configured is incompatible with its required type. – A service configured is incompatible with its required type. – A service configured is incompatible with its required type."
+}

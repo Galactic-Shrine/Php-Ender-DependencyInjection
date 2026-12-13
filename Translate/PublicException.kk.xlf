@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="kk" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.container.circular_service" xml:space="preserve"><source>Services form a circular dependency.</source><target>Керіктің өңдеуге өңдеуге өңдеуге өңдеу.</target></trans-unit>
+      <trans-unit id="ender.container.circular_alias" xml:space="preserve"><source>Service aliases form a cycle.</source><target>Ауыз мен цикл бар.</target></trans-unit>
+      <trans-unit id="ender.container.service_id_empty" xml:space="preserve"><source>A service identifier is required.</source><target>Ауыздан тұрады сервіс-идентификатор.</target></trans-unit>
+      <trans-unit id="ender.container.service_missing" xml:space="preserve"><source>The requested service is unavailable.</source><target>Қазіргі таңда жабдықтар қызмет көрсетуге болады.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_missing" xml:space="preserve"><source>A constructor dependency requires explicit configuration.</source><target>Қазіргі таңда бүкіл әлемдегі конфессиялар мен конфессиялар мен конфессиялар мен конфессиялар бар.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_ambiguous" xml:space="preserve"><source>Multiple services match a constructor dependency.</source><target>Көңілді сергітерлік әндер шыққан.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_type_mismatch" xml:space="preserve"><source>A configured service is incompatible with its required type.</source><target>Қазіргі таңда бүкіл әлемде өте көп айтылады.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

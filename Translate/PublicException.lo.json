@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "ການບໍລິການເປັນການປິ່ນປົວ circular.",
+  "ender.container.circular_alias": "ການບໍລິການ Aliases form a cycle.",
+  "ender.container.service_id_empty": "ການບໍລິການ ID ແມ່ນຕ້ອງການ.",
+  "ender.container.service_missing": "ການບໍລິການທີ່ຕ້ອງການແມ່ນບໍ່ມີ.",
+  "ender.container.autowire_missing": "ການຄຸ້ມຄອງຄຸ້ມຄອງຄຸ້ມຄອງຄຸ້ມຄອງຄຸ້ມຄອງຄຸ້ມຄອງຄຸ້ມຄອງ",
+  "ender.container.autowire_ambiguous": "ການບໍລິການຫຼາຍກ່ວາການເຊື່ອມຕໍ່ການເຊື່ອມຕໍ່ Constructor.",
+  "ender.container.autowire_type_mismatch": "ການບໍລິການທີ່ຖືກສ້າງຕັ້ງຂຶ້ນແມ່ນ incompatible with its required type."
+}

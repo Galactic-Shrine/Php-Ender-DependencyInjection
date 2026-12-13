@@ -1,0 +1,7 @@
+ender.container.circular_service: "עס איז אַ מעגל סלע."
+ender.container.circular_alias: "סאַוואַז איז סאַוואַז סאַוואַז."
+ender.container.service_id_empty: "די שירות זין איז צורך."
+ender.container.service_missing: "די שירות אין די זמין."
+ender.container.autowire_missing: "אַ באָצוואַנאַטיש אַ באָצוואַנאַטיש אַ באָצוואַנאַטיש אַ באָצוואַנאַטיש."
+ender.container.autowire_ambiguous: "ס'איז דא א ס'איז דא ס'איז דא ס'איז דא ס'איז דא ס'איז דא ס'איז דא ס'איז דא ס'איז דא ס'איז דא ס'איז דא ס'איז דא ס'איז דא ס'איז דא."
+ender.container.autowire_type_mismatch: "עס איז געפירט אַ שירות איז אינטראקטיבי צו די דרישה סוג."

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Dit vorm &#x27;n cirkulêre afhanklikheid.</text>
+  <text key="ender.container.circular_alias">Service aliases vorm &#x27;n tydperk.</text>
+  <text key="ender.container.service_id_empty">&#x27;N Service ID is vereis.</text>
+  <text key="ender.container.service_missing">Die verzoekte service is nie beskikbaar nie.</text>
+  <text key="ender.container.autowire_missing">&#x27;N Konstruksie afhanklikheid vereis uitdrukkelike konfigurasie.</text>
+  <text key="ender.container.autowire_ambiguous">Multiple diensten voldoen aan &#x27;n konstruksie versekerheid.</text>
+  <text key="ender.container.autowire_type_mismatch">&#x27;N Konfigureerde diens is onverenigbaar met sy vereiste tipe.</text>
+</translations>

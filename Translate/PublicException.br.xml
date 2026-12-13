@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">D&#x27;Argent, e se forme e dependenci cirkular.</text>
+  <text key="ender.container.circular_alias">Sa&#x27; e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</text>
+  <text key="ender.container.service_id_empty">Un service identifier e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e.</text>
+  <text key="ender.container.service_missing">D&#x27;un service qu&#x27;e e e e e e e e e e e e e e e e e e e e e e</text>
+  <text key="ender.container.autowire_missing">Un constructor dependency requires explicite configuration.</text>
+  <text key="ender.container.autowire_ambiguous">Multifunkservice eco a constructor dependency.</text>
+  <text key="ender.container.autowire_type_mismatch">Un service is incompatible with its required type. - Un service is incompatible with its required type.</text>
+</translations>

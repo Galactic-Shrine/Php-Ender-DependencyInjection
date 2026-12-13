@@ -1,0 +1,7 @@
+ender.container.circular_service: "Layanan-layanan provisi membentuk dependensi melingkar."
+ender.container.circular_alias: "Nama samaran Dinas adalah sebuah siklus."
+ender.container.service_id_empty: "Pengenal layanan diperlukan."
+ender.container.service_missing: "Layanan yang diminta tidak tersedia."
+ender.container.autowire_missing: "Kebergantungan konstruktor membutuhkan konfigurasi eksplisit."
+ender.container.autowire_ambiguous: "Layanan multiple wireless cocok dengan ketergantungan konstruktor."
+ender.container.autowire_type_mismatch: "Sebuah layanan yang dikonfigurasi tidak kompatibel dengan jenisnya yang diperlukan."

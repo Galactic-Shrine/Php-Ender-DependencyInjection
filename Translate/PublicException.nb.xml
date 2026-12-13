@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Tjenester utgjør en sirkulær avhengighet.</text>
+  <text key="ender.container.circular_alias">Service alias danner en syklus.</text>
+  <text key="ender.container.service_id_empty">En tjenesteidentifikator er nødvendig.</text>
+  <text key="ender.container.service_missing">Den etterspurte tjenesten er ikke tilgjengelig.</text>
+  <text key="ender.container.autowire_missing">Konstruktørens avhengighet krever eksplisitt konfigurasjon.</text>
+  <text key="ender.container.autowire_ambiguous">Flere tjenester matcher en konstruktør avhengighet.</text>
+  <text key="ender.container.autowire_type_mismatch">En konfigurert tjeneste er inkompatibel med den nødvendige typen.</text>
+</translations>

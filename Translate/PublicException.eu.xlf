@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="eu" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.container.circular_service" xml:space="preserve"><source>Services form a circular dependency.</source><target>Zerbitzuek mendekotasun zirkularra osatzen dute.</target></trans-unit>
+      <trans-unit id="ender.container.circular_alias" xml:space="preserve"><source>Service aliases form a cycle.</source><target>Zerbitzu-aliasek ziklo bat osatzen dute.</target></trans-unit>
+      <trans-unit id="ender.container.service_id_empty" xml:space="preserve"><source>A service identifier is required.</source><target>Zerbitzu-identifikatzaile bat behar da.</target></trans-unit>
+      <trans-unit id="ender.container.service_missing" xml:space="preserve"><source>The requested service is unavailable.</source><target>Eskatutako zerbitzua ez dago eskuragarri.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_missing" xml:space="preserve"><source>A constructor dependency requires explicit configuration.</source><target>Konstruktorearen mendekotasunak konfigurazio zehatza eskatzen du.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_ambiguous" xml:space="preserve"><source>Multiple services match a constructor dependency.</source><target>Hainbat zerbitzuk bat egiten dute konstruktorearen mendekotasunarekin.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_type_mismatch" xml:space="preserve"><source>A configured service is incompatible with its required type.</source><target>Konfiguratutako zerbitzua ez da bateragarria behar den motarekin.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

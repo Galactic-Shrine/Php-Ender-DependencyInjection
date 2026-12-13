@@ -1,0 +1,7 @@
+ender.container.circular_service: "サービスは、円の依存関係を形成します。"
+ender.container.circular_alias: "サービスエイリアスはサイクルを形成します。"
+ender.container.service_id_empty: "サービス識別子が必要です。"
+ender.container.service_missing: "リクエストされたサービスはご利用いただけません。"
+ender.container.autowire_missing: "コンストラクタ依存性は明示的な設定が必要です。"
+ender.container.autowire_ambiguous: "複数のサービスはコンストラクタの依存性にマッチします。"
+ender.container.autowire_type_mismatch: "設定されたサービスは、必要なタイプと互換性がありません。"

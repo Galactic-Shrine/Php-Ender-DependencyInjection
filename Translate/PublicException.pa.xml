@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">ਸੇਵਾ ਦੀ ਇੱਕ ਰਕਸ਼ੇ ਦੇ ਦਬਾਅ ਹੈ.</text>
+  <text key="ender.container.circular_alias">ਸੇਵਾ Aliases ਇੱਕ ਲਾਈਨ ਬਣਾਉਣ ਲਈ.</text>
+  <text key="ender.container.service_id_empty">ਸੇਵਾ ਪ੍ਰਦਾਨ ਕਰਨ ਦੀ ਲੋੜ ਹੈ.</text>
+  <text key="ender.container.service_missing">ਸਹਾਇਤਾ ਦੀ ਲੋੜ ਹੈ, ਜੋ ਕਿ ਉਪਲੱਬਧ ਹੈ.</text>
+  <text key="ender.container.autowire_missing">ਇੱਕ constructor ਜਹਾਜ਼ ਨੂੰ explicit configuration ਦੀ ਲੋੜ ਹੈ.</text>
+  <text key="ender.container.autowire_ambiguous">ਬਹੁਤ ਸਾਰੇ ਸੇਵਾ ਦੇ ਨਾਲ ਸੰਪਰਕ ਕਰਨ ਲਈ ਇੱਕ constructor dependency.</text>
+  <text key="ender.container.autowire_type_mismatch">ਇੱਕ ਸੰਯੁਕਤ ਸੇਵਾ ਇਸ ਦੀ ਲੋੜ ਦੇ ਕਿਸਮ ਦੇ ਨਾਲ ਸੰਯੁਕਤ ਹੈ.</text>
+</translations>

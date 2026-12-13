@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Кызматтар тегерек көз карандылыкты түзөт.",
+  "ender.container.circular_alias": "Кызмат көрсөтүү псевдонимдери циклди түзөт.",
+  "ender.container.service_id_empty": "Кызматтын идентификатору талап кылынат.",
+  "ender.container.service_missing": "Сураныч менен берилген кызмат жеткиликтүү эмес.",
+  "ender.container.autowire_missing": "Конструкторго көз карандылык ачык конфигурацияны талап кылат.",
+  "ender.container.autowire_ambiguous": "Бир нече кызматтар конструкторго көз карандылыкка дал келет.",
+  "ender.container.autowire_type_mismatch": "Конфигурацияланган кызмат анын талап кылынган түрү менен шайкеш келбейт."
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">وتشكل الخدمات تبعية دائرية.</text>
+  <text key="ender.container.circular_alias">تشكل أسماء مستعارة الخدمة دورة.</text>
+  <text key="ender.container.service_id_empty">ولا بد من تحديد هوية الخدمة.</text>
+  <text key="ender.container.service_missing">والخدمة المطلوبة غير متاحة.</text>
+  <text key="ender.container.autowire_missing">ويتطلب الاعتماد على البناء تشكيلة واضحة.</text>
+  <text key="ender.container.autowire_ambiguous">الخدمات المتعددة تضاهي تبعية البناء</text>
+  <text key="ender.container.autowire_type_mismatch">والخدمة التكوينية لا تتوافق مع نوعها المطلوب.</text>
+</translations>

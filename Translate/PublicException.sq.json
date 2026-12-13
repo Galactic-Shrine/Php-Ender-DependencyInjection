@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Shërbimet formojnë një varësi rrethore.",
+  "ender.container.circular_alias": "Aliaset e shërbimit formojnë një cikël.",
+  "ender.container.service_id_empty": "Kërkohet një tregues shërbimi.",
+  "ender.container.service_missing": "Shërbimi i kërkuar nuk është në dispozicion.",
+  "ender.container.autowire_missing": "Një vartës ndërtimi kërkon një konfigurim të qartë.",
+  "ender.container.autowire_ambiguous": "Shërbimet e shumta përputhen me varësinë e një ndërtuesi.",
+  "ender.container.autowire_type_mismatch": "Një shërbim i konfiguruar nuk përputhet me llojin e tij të kërkuar."
+}

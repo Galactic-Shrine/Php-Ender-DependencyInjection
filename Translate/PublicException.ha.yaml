@@ -1,0 +1,7 @@
+ender.container.circular_service: "Tsarin tsarin tsarin tsarin tsarin tsarin tsarin."
+ender.container.circular_alias: "Service aliases za a ciklus."
+ender.container.service_id_empty: "A service ID ya ce."
+ender.container.service_missing: "The tafiya tafiya ne mai kyau."
+ender.container.autowire_missing: "A constructor abokan ciniki za a iya samar da samar da configuration."
+ender.container.autowire_ambiguous: "Multiple Services yana da wani constructor abokan ciniki."
+ender.container.autowire_type_mismatch: "A wani samfurin service ne mai samar da wani mahimmanci."

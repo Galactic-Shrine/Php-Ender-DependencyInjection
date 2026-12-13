@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Usługi tworzą kolistą zależność.",
+  "ender.container.circular_alias": "Pseudonimy serwisowe tworzą cykl.",
+  "ender.container.service_id_empty": "Wymagany jest identyfikator usługi.",
+  "ender.container.service_missing": "Żądana usługa jest niedostępna.",
+  "ender.container.autowire_missing": "Zależność konstruktora wymaga wyraźnej konfiguracji.",
+  "ender.container.autowire_ambiguous": "Wiele usług pasuje do zależności konstruktora.",
+  "ender.container.autowire_type_mismatch": "Konfigurowana usługa jest niezgodna z wymaganym typem."
+}

@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Hizmetler bir dairesel bağımlılık oluşturur.",
+  "ender.container.circular_alias": "Servis alias bir döngü oluşturur.",
+  "ender.container.service_id_empty": "Bir servis tanımlayıcısı gereklidir.",
+  "ender.container.service_missing": "Talep edilen hizmet mevcut değildir.",
+  "ender.container.autowire_missing": "Yapıcı bağımlılık açık yapılandırma gerektirir.",
+  "ender.container.autowire_ambiguous": "Birden fazla hizmet bir inşaat veya bağımlılıkla eşleştirir.",
+  "ender.container.autowire_type_mismatch": "yapılandırılmış bir hizmet, gerekli türü ile uyumlu değildir."
+}

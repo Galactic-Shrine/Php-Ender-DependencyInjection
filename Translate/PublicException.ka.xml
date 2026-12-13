@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">სამართალდამცველობისა და სამართალდამცველობისა და სამართალდამცველობისა და სამართალდამცველობისა და სამართალდამცველობისა.</text>
+  <text key="ender.container.circular_alias">დასახელება: Service aliases form a cycle.</text>
+  <text key="ender.container.service_id_empty">გამოგზავნილია: 16 Jul, 2017 · პროფილი · პირადი მიმოწერა · ჩატი · ჩატი · ელფოსტა</text>
+  <text key="ender.container.service_missing">გამოგზავნილია: 16 Jul, 2017 · პროფილი · პირადი მიმოწერა · ჩატი · ჩატი · ელფოსტა</text>
+  <text key="ender.container.autowire_missing">A Constructor Dependency requires explicit configuration (გამარჯვებული მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური)</text>
+  <text key="ender.container.autowire_ambiguous">Multiple services match a constructor dependence (გამარჯვებული მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური)</text>
+  <text key="ender.container.autowire_type_mismatch">A configured service is incompatible with its required type (გამარჯვებული სისტემა არასამთავრობო არასამთავრობო არასამთავრობო არასამთავრობო არასამთავრობო არასამთავრობო არასამთავრობო სისტემა).</text>
+</translations>

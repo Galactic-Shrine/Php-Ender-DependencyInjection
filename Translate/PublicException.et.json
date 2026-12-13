@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Teenused moodustavad ringsõltuvuse.",
+  "ender.container.circular_alias": "Teenuse varjunimed moodustavad tsükli.",
+  "ender.container.service_id_empty": "Nõutav on teenuse identifikaator.",
+  "ender.container.service_missing": "Soovitud teenus ei ole kättesaadav.",
+  "ender.container.autowire_missing": "Konstruktori sõltuvus nõuab selget konfiguratsiooni.",
+  "ender.container.autowire_ambiguous": "Mitmed teenused vastavad konstruktori sõltuvusele.",
+  "ender.container.autowire_type_mismatch": "Konfigureeritud teenus ei sobi kokku selle nõutud tüübiga."
+}

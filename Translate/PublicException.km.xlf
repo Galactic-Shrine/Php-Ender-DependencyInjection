@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="km" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.container.circular_service" xml:space="preserve"><source>Services form a circular dependency.</source><target>ការផ្តល់សេវាកម្មគឺជាការបញ្ជាទូទៅ។</target></trans-unit>
+      <trans-unit id="ender.container.circular_alias" xml:space="preserve"><source>Service aliases form a cycle.</source><target>សាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យ</target></trans-unit>
+      <trans-unit id="ender.container.service_id_empty" xml:space="preserve"><source>A service identifier is required.</source><target>ការផ្តល់ជូនសេវាកម្មគឺជាការគាំទ្រ។</target></trans-unit>
+      <trans-unit id="ender.container.service_missing" xml:space="preserve"><source>The requested service is unavailable.</source><target>ការផ្តល់សេវាកម្មដែលត្រូវការមិនអាចរកបាន។</target></trans-unit>
+      <trans-unit id="ender.container.autowire_missing" xml:space="preserve"><source>A constructor dependency requires explicit configuration.</source><target>ការរចនាសម្ព័ន្ធការរចនាសម្ព័ន្ធគួរតែមានការរចនាសម្ព័ន្ធគួរតែមានការរចនាសម្ព័ន្ធពិសេស។</target></trans-unit>
+      <trans-unit id="ender.container.autowire_ambiguous" xml:space="preserve"><source>Multiple services match a constructor dependency.</source><target>ការសេវាកម្មផ្សេងទៀតគឺជាការបញ្ជាការរចនាសម្ព័ន្ធនៃការរចនាសម្ព័ន្ធមួយ។</target></trans-unit>
+      <trans-unit id="ender.container.autowire_type_mismatch" xml:space="preserve"><source>A configured service is incompatible with its required type.</source><target>ការផ្តល់សេវាកម្មដែលត្រូវបានបំណងគឺមិនគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការ។</target></trans-unit>
+    </body>
+  </file>
+</xliff>

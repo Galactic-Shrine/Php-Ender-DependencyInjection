@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Layanan-layanan provisi membentuk dependensi melingkar.</text>
+  <text key="ender.container.circular_alias">Nama samaran Dinas adalah sebuah siklus.</text>
+  <text key="ender.container.service_id_empty">Pengenal layanan diperlukan.</text>
+  <text key="ender.container.service_missing">Layanan yang diminta tidak tersedia.</text>
+  <text key="ender.container.autowire_missing">Kebergantungan konstruktor membutuhkan konfigurasi eksplisit.</text>
+  <text key="ender.container.autowire_ambiguous">Layanan multiple wireless cocok dengan ketergantungan konstruktor.</text>
+  <text key="ender.container.autowire_type_mismatch">Sebuah layanan yang dikonfigurasi tidak kompatibel dengan jenisnya yang diperlukan.</text>
+</translations>

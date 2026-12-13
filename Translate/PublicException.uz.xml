@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Bir qarkular bağımlılığı qoʻyadi.</text>
+  <text key="ender.container.circular_alias">Servis aliaslar bir ciklikdir.</text>
+  <text key="ender.container.service_id_empty">Bir servis identifikatori lazım.</text>
+  <text key="ender.container.service_missing">U&#x27;ziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziz</text>
+  <text key="ender.container.autowire_missing">Konstruktör bağımlılığı explicit configuration gerektirir.</text>
+  <text key="ender.container.autowire_ambiguous">Multiple servis bir constructor bağımlılığı ilə uydu.</text>
+  <text key="ender.container.autowire_type_mismatch">Bir konfiguratni servis o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz.</text>
+</translations>

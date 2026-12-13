@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">A szolgáltatások körkörös függőséget képeznek.</text>
+  <text key="ender.container.circular_alias">A szolgáltatási álnevek egy ciklust alkotnak.</text>
+  <text key="ender.container.service_id_empty">A szolgáltatás azonosítója szükséges.</text>
+  <text key="ender.container.service_missing">A kért szolgáltatás nem elérhető.</text>
+  <text key="ender.container.autowire_missing">A konstruktor-függőség kifejezett konfigurációt igényel.</text>
+  <text key="ender.container.autowire_ambiguous">Többszörös szolgáltatás megfelel a konstruktor függőségének.</text>
+  <text key="ender.container.autowire_type_mismatch">A beállított szolgáltatás nem egyeztethető össze az előírt típussal.</text>
+</translations>

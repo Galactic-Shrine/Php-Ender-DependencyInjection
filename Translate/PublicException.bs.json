@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Službe predstavljaju cirkularnu ovisnost.",
+  "ender.container.circular_alias": "Službeni aliazi formiraju ciklus.",
+  "ender.container.service_id_empty": "Potrebna je službena identifikacija.",
+  "ender.container.service_missing": "Zatražena usluga nije dostupna.",
+  "ender.container.autowire_missing": "Ovisnost o konstruktoru zahteva izričitu konfiguraciju.",
+  "ender.container.autowire_ambiguous": "Mnoge usluge odgovaraju ovisnosti graditelja.",
+  "ender.container.autowire_type_mismatch": "Konfigurirana usluga je neusklađen sa svojim potrebnim tipom."
+}

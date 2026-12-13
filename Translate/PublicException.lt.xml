@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Paslaugos - tai apykaitinė priklausomybė.</text>
+  <text key="ender.container.circular_alias">Paslaugos slapyvardžiai sudaro ciklą.</text>
+  <text key="ender.container.service_id_empty">Unikalus paslaugos identifikatorius.</text>
+  <text key="ender.container.service_missing">Prašoma paslauga neprieinama.</text>
+  <text key="ender.container.autowire_missing">Konstruktoriaus priklausomybei reikalinga aiški konfigūracija.</text>
+  <text key="ender.container.autowire_ambiguous">Keli paslaugos atitinka statybininko priklausomybę.</text>
+  <text key="ender.container.autowire_type_mismatch">Sukonfigūruota paslauga yra nesuderinama su jos reikalaujamu tipu.</text>
+</translations>

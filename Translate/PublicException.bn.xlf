@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="bn" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.container.circular_service" xml:space="preserve"><source>Services form a circular dependency.</source><target>সার্কুলার নির্ভরতার মাধ্যমে সেবা করা।</target></trans-unit>
+      <trans-unit id="ender.container.circular_alias" xml:space="preserve"><source>Service aliases form a cycle.</source><target>একটি চক্রের অনুরূপ সার্ভিস।</target></trans-unit>
+      <trans-unit id="ender.container.service_id_empty" xml:space="preserve"><source>A service identifier is required.</source><target>একটি সার্ভিস সনাক্তকারী প্রয়োজন।</target></trans-unit>
+      <trans-unit id="ender.container.service_missing" xml:space="preserve"><source>The requested service is unavailable.</source><target>অনুরোধ করা পরিসেবা উপলব্ধ নয়।</target></trans-unit>
+      <trans-unit id="ender.container.autowire_missing" xml:space="preserve"><source>A constructor dependency requires explicit configuration.</source><target>একটি কাঠামোর নির্ভরতার জন্য সুনির্দিষ্ট কনফিগারেশন প্রয়োজন ।</target></trans-unit>
+      <trans-unit id="ender.container.autowire_ambiguous" xml:space="preserve"><source>Multiple services match a constructor dependency.</source><target>একাধিক সার্ভিস একটি কারিগর নির্ভরতার সাথে মিল রাখে।</target></trans-unit>
+      <trans-unit id="ender.container.autowire_type_mismatch" xml:space="preserve"><source>A configured service is incompatible with its required type.</source><target>কনফিগার করা পরিসেবাটি প্রয়োজনীয় ধরনের সাথে সুসংগত নয়।</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Službe predstavljaju cirkularnu ovisnost.</text>
+  <text key="ender.container.circular_alias">Službeni aliazi formiraju ciklus.</text>
+  <text key="ender.container.service_id_empty">Potrebna je službena identifikacija.</text>
+  <text key="ender.container.service_missing">Zatražena usluga nije dostupna.</text>
+  <text key="ender.container.autowire_missing">Ovisnost o konstruktoru zahtijeva izričitu konfiguraciju.</text>
+  <text key="ender.container.autowire_ambiguous">Mnogobrojne usluge odgovaraju ovisnosti graditelja.</text>
+  <text key="ender.container.autowire_type_mismatch">Konfigurirana usluga nije kompatibilna sa svojim potrebnim tipom.</text>
+</translations>

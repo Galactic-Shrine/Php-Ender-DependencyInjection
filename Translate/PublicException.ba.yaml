@@ -1,0 +1,7 @@
+ender.container.circular_service: "Циркулярная зависимость."
+ender.container.circular_alias: "Циклының алиазсы бар."
+ender.container.service_id_empty: "Услуганың идентификацияға ысул менән нужны."
+ender.container.service_missing: "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда."
+ender.container.autowire_missing: "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда ("
+ender.container.autowire_ambiguous: "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда ("
+ender.container.autowire_type_mismatch: "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда ("

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Storitve so krožna odvisnost.</text>
+  <text key="ender.container.circular_alias">Servisni vzdevki tvorijo cikel.</text>
+  <text key="ender.container.service_id_empty">Zahteva se identifikator storitve.</text>
+  <text key="ender.container.service_missing">Zahtevana storitev ni na voljo.</text>
+  <text key="ender.container.autowire_missing">Gradbena odvisnost zahteva eksplicitno konfiguracijo.</text>
+  <text key="ender.container.autowire_ambiguous">Več storitev se ujema z odvisnostjo konstruktorja.</text>
+  <text key="ender.container.autowire_type_mismatch">Nastavljena storitev ni združljiva z zahtevano vrsto.</text>
+</translations>

@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Storitve so krožna odvisnost.",
+  "ender.container.circular_alias": "Servisni vzdevki tvorijo cikel.",
+  "ender.container.service_id_empty": "Zahteva se identifikator storitve.",
+  "ender.container.service_missing": "Zahtevana storitev ni na voljo.",
+  "ender.container.autowire_missing": "Gradbena odvisnost zahteva eksplicitno konfiguracijo.",
+  "ender.container.autowire_ambiguous": "Več storitev se ujema z odvisnostjo konstruktorja.",
+  "ender.container.autowire_type_mismatch": "Nastavljena storitev ni združljiva z zahtevano vrsto."
+}

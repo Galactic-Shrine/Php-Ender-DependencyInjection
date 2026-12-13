@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Servoj formas cirklan dependecon.</text>
+  <text key="ender.container.circular_alias">Servosonoj formas ciklon.</text>
+  <text key="ender.container.service_id_empty">Servoidentigilo estas postulata.</text>
+  <text key="ender.container.service_missing">La petita servo estas neatingebla.</text>
+  <text key="ender.container.autowire_missing">Konstruistodependeco postulas eksplicitan konfiguracion.</text>
+  <text key="ender.container.autowire_ambiguous">Multoblaj servoj egalas konstrukciistdependecon.</text>
+  <text key="ender.container.autowire_type_mismatch">Aranĝita servo estas malkongrua kun sia postulata tipo.</text>
+</translations>

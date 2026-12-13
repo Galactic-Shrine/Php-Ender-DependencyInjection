@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "د خدمتونو د چرخه د اعتیاد شکل کوي.",
+  "ender.container.circular_alias": "د خدمت Aliases د چرخه جوړ کړي.",
+  "ender.container.service_id_empty": "د خدمتونو د شناسې اړتیا لري.",
+  "ender.container.service_missing": "د درخواست شوي خدمت نه ده.",
+  "ender.container.autowire_missing": "د جوړونکي د اعتیاد د واضح ترتیب اړتیا لري.",
+  "ender.container.autowire_ambiguous": "د ډیری خدمتونه د جوړونکي د اعتیاد سره مطابقت لري.",
+  "ender.container.autowire_type_mismatch": "د جوړ شوي خدمت د اړتیا ډول سره غیرمستقیم دی."
+}

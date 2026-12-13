@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Els serveis formen una dependència circular.</text>
+  <text key="ender.container.circular_alias">Els àlies del servei formen un cicle.</text>
+  <text key="ender.container.service_id_empty">Es requereix un identificador de servei.</text>
+  <text key="ender.container.service_missing">El servei sol· licitat no està disponible.</text>
+  <text key="ender.container.autowire_missing">Una dependència constructora requereix configuració explícita.</text>
+  <text key="ender.container.autowire_ambiguous">Múltiples serveis coincideixen amb una dependència constructora.</text>
+  <text key="ender.container.autowire_type_mismatch">Un servei configurat és incompatible amb el seu tipus requerit.</text>
+</translations>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Tha mi a dèanamh a &#x27;circular dependence.</text>
+  <text key="ender.container.circular_alias">Tha mi a dèanamh a &#x27;s cycle.</text>
+  <text key="ender.container.service_id_empty">Tha an identifying service àm.</text>
+  <text key="ender.container.service_missing">Tha e fìor mu dàimh, fìor mu dàimh, fìor mu dàimh.</text>
+  <text key="ender.container.autowire_missing">A &#x27;constructor dependence requires explicit configuration. - A &#x27;constructor dependence requires explicit configuration.</text>
+  <text key="ender.container.autowire_ambiguous">Multiple service match a constructor dependence.</text>
+  <text key="ender.container.autowire_type_mismatch">A &#x27;Service configuid is incompatible with its required type.</text>
+</translations>

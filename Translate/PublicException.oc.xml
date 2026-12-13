@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Lo trabalh es una dependéncia circular.</text>
+  <text key="ender.container.circular_alias">L&#x27;alias de servici forman un cicle.</text>
+  <text key="ender.container.service_id_empty">Se pòt demandar un identificador de servici.</text>
+  <text key="ender.container.service_missing">Lo servici demandat es pas disponible.</text>
+  <text key="ender.container.autowire_missing">Una dependéncia de constructor requere una configuracion explicita.</text>
+  <text key="ender.container.autowire_ambiguous">Diversas servicias correspondan a una dependéncia de constructor.</text>
+  <text key="ender.container.autowire_type_mismatch">Un servici configurat es incompatible amb lo tipe requisit.</text>
+</translations>

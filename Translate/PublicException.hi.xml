@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">सेवाएं एक परिपत्र निर्भरता बनाती हैं।</text>
+  <text key="ender.container.circular_alias">सेवा aliases एक चक्र के रूप में।</text>
+  <text key="ender.container.service_id_empty">एक सेवा पहचानकर्ता की आवश्यकता होती है।</text>
+  <text key="ender.container.service_missing">अनुरोधित सेवा अनुपलब्ध है।</text>
+  <text key="ender.container.autowire_missing">एक निर्माता निर्भरता को स्पष्ट विन्यास की आवश्यकता होती है।</text>
+  <text key="ender.container.autowire_ambiguous">एकाधिक सेवाएं एक निर्माता निर्भरता से मेल खाती हैं।</text>
+  <text key="ender.container.autowire_type_mismatch">एक कॉन्फ़िगर सेवा अपने आवश्यक प्रकार के साथ असंगत है।</text>
+</translations>

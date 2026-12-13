@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Услуги образуют круговую зависимость.</text>
+  <text key="ender.container.circular_alias">Сервисные псевдонимы образуют цикл.</text>
+  <text key="ender.container.service_id_empty">Требуется служебный идентификатор.</text>
+  <text key="ender.container.service_missing">Запрошенная услуга недоступна.</text>
+  <text key="ender.container.autowire_missing">Зависимость от конструктора требует четкой конфигурации.</text>
+  <text key="ender.container.autowire_ambiguous">Несколько сервисов соответствуют зависимости конструктора.</text>
+  <text key="ender.container.autowire_type_mismatch">Настроенная услуга несовместима с требуемым типом.</text>
+</translations>

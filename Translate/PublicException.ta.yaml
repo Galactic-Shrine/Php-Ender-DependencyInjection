@@ -1,0 +1,7 @@
+ender.container.circular_service: "ஆங்கிலத்தில் Circular Dependency என்பார்கள்."
+ender.container.circular_alias: "சேவை அலகுகள் ஒரு சுழற்சியை உருவாக்குகிறது."
+ender.container.service_id_empty: "ஒரு சேவை அடையாளம் தேவைப்படுகிறது."
+ender.container.service_missing: "தேவையான சேவை கிடைக்கவில்லை."
+ender.container.autowire_missing: "ஒரு கட்டமைப்பாளர் பொறுப்பு தெளிவான கட்டமைப்பு தேவை."
+ender.container.autowire_ambiguous: "பல்வேறு சேவைகள் ஒரு கட்டமைப்பாளர் பொறுப்பு ஒப்பிடுகிறது."
+ender.container.autowire_type_mismatch: "ஒரு கட்டமைக்கப்பட்ட சேவை அதன் தேவையான வகை பொருந்தாது."

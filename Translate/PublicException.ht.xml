@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Sèvis yo forme yon depènasyon sirkular.</text>
+  <text key="ender.container.circular_alias">sèvis alias yo forme yon sikòl.</text>
+  <text key="ender.container.service_id_empty">Yon sèvis ID se bezwen.</text>
+  <text key="ender.container.service_missing">Sèvis ou te pa disponib.</text>
+  <text key="ender.container.autowire_missing">Yon konfigirasyon konstrikasyon bezwen konfigirasyon eksplisite.</text>
+  <text key="ender.container.autowire_ambiguous">Multipl sèvis se pa yon konstrikè depann.</text>
+  <text key="ender.container.autowire_type_mismatch">Yon sèvis konfigure se incompatib ak kalite li yo bezwen.</text>
+</translations>

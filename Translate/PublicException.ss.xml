@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Usayizi kuhlanganise lokushisa lokushisa.</text>
+  <text key="ender.container.circular_alias">I-Service Aliases kuyinto i-cycle.</text>
+  <text key="ender.container.service_id_empty">Kuhlolwe kulungile nge-Service ID.</text>
+  <text key="ender.container.service_missing">Iwebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi</text>
+  <text key="ender.container.autowire_missing">I-constructor dependency kufuneka ukunakekelwa ku-konfiguration.</text>
+  <text key="ender.container.autowire_ambiguous">Usayizi ezininzi kulinganiswa ku-constructor dependency.</text>
+  <text key="ender.container.autowire_type_mismatch">Iwebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi</text>
+</translations>

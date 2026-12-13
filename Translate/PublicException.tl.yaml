@@ -1,0 +1,7 @@
+ender.container.circular_service: "Ang mga paglilingkod ay bumubuo ng isang pabilog na dependensiya."
+ender.container.circular_alias: "Ang paglilingkod alyas ay bumubuo ng isang siklo."
+ender.container.service_id_empty: "Kailangan ang serbisyong identifier."
+ender.container.service_missing: "Ang hiniling na serbisyo ay hindi maaaring makuha."
+ender.container.autowire_missing: "Ang isang dependensiya sa pagtatayo ay nangangailangan ng maliwanag na kaayusan."
+ender.container.autowire_ambiguous: "Ang maramihang paglilingkod ay katugma ng pagkasugapa sa pagtatayo."
+ender.container.autowire_type_mismatch: "Ang isang nakaayos na serbisyo ay hindi kasuwato ng kinakailangang uri nito."

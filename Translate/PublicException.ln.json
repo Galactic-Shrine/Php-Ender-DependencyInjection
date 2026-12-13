@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Tango ya Tango ya Tango ya Tango.",
+  "ender.container.circular_alias": "Servis Aliases na makolinhot.",
+  "ender.container.service_id_empty": "Penza ya Service ID.",
+  "ender.container.service_missing": "Tango ya Tango ya Tango ya Tango ya Tango ya Tango",
+  "ender.container.autowire_missing": "Moko ya moko ya moko ya moko ya moko ya moko ya moko",
+  "ender.container.autowire_ambiguous": "Multiple services matisa a constructor dependency.",
+  "ender.container.autowire_type_mismatch": "Tango ya Tango ya Tango ya Tango ya Tango ya Tango ya Tango"
+}

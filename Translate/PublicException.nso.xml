@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Pitsi ya go tsirkular.</text>
+  <text key="ender.container.circular_alias">Moka ya Moka ya Moka ya Moka.</text>
+  <text key="ender.container.service_id_empty">Moka ya mola ya mola ya mola.</text>
+  <text key="ender.container.service_missing">Moka ya mola ya mola ya mola ya mola.</text>
+  <text key="ender.container.autowire_missing">Molao wa molao wa Molao wa Molao wa Molao wa Molao wa Molao wa Molao wa Molao wa Molao wa Molao wa Molao wa Molao wa Molao.</text>
+  <text key="ender.container.autowire_ambiguous">Pitsi go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go</text>
+  <text key="ender.container.autowire_type_mismatch">Pitsi ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go.</text>
+</translations>

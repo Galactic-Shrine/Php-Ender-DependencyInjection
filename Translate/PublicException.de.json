@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Dienstleistungen bilden eine zirkuläre Abhängigkeit.",
+  "ender.container.circular_alias": "Service-Aliase bilden einen Zyklus.",
+  "ender.container.service_id_empty": "Ein Service Identifier ist erforderlich.",
+  "ender.container.service_missing": "Der angeforderte Service ist nicht verfügbar.",
+  "ender.container.autowire_missing": "Eine Konstruktorabhängigkeit erfordert eine explizite Konfiguration.",
+  "ender.container.autowire_ambiguous": "Mehrere Dienste passen zu einer Konstruktorabhängigkeit.",
+  "ender.container.autowire_type_mismatch": "Ein konfigurierter Dienst ist mit dem erforderlichen Typ nicht kompatibel."
+}

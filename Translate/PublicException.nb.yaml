@@ -1,0 +1,7 @@
+ender.container.circular_service: "Tjenester utgjør en sirkulær avhengighet."
+ender.container.circular_alias: "Service alias danner en syklus."
+ender.container.service_id_empty: "En tjenesteidentifikator er nødvendig."
+ender.container.service_missing: "Den etterspurte tjenesten er ikke tilgjengelig."
+ender.container.autowire_missing: "Konstruktørens avhengighet krever eksplisitt konfigurasjon."
+ender.container.autowire_ambiguous: "Flere tjenester matcher en konstruktør avhengighet."
+ender.container.autowire_type_mismatch: "En konfigurert tjeneste er inkompatibel med den nødvendige typen."

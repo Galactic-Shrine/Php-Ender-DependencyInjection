@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Shërbimet formojnë një varësi rrethore.</text>
+  <text key="ender.container.circular_alias">Aliaset e shërbimit formojnë një cikël.</text>
+  <text key="ender.container.service_id_empty">Kërkohet një tregues shërbimi.</text>
+  <text key="ender.container.service_missing">Shërbimi i kërkuar nuk është në dispozicion.</text>
+  <text key="ender.container.autowire_missing">Një vartës ndërtimi kërkon një konfigurim të qartë.</text>
+  <text key="ender.container.autowire_ambiguous">Shërbimet e shumta përputhen me varësinë e një ndërtuesi.</text>
+  <text key="ender.container.autowire_type_mismatch">Një shërbim i konfiguruar nuk përputhet me llojin e tij të kërkuar.</text>
+</translations>

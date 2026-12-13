@@ -1,0 +1,6 @@
+ender.container.circular_service: "Digg, digg, digg, digg."
+ender.container.circular_alias: "Service Aliases bi bi cycle."
+ender.container.service_id_empty: "Digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg"
+ender.container.service_missing: "Digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg"
+ender.container.autowire_missing: "Buur-dependence va ka konfigure."
+ender.container.autowire_type_mismatch: "Digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg"

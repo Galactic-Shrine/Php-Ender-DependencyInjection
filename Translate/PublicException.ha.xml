@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Tsarin tsarin tsarin tsarin tsarin tsarin tsarin.</text>
+  <text key="ender.container.circular_alias">Service aliases za a ciklus.</text>
+  <text key="ender.container.service_id_empty">A service ID ya ce.</text>
+  <text key="ender.container.service_missing">The tafiya tafiya ne mai kyau.</text>
+  <text key="ender.container.autowire_missing">A constructor abokan ciniki za a iya samar da samar da configuration.</text>
+  <text key="ender.container.autowire_ambiguous">Multiple Services yana da wani constructor abokan ciniki.</text>
+  <text key="ender.container.autowire_type_mismatch">A wani samfurin service ne mai samar da wani mahimmanci.</text>
+</translations>

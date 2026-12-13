@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">د خدمتونو د چرخه د اعتیاد شکل کوي.</text>
+  <text key="ender.container.circular_alias">د خدمت Aliases د چرخه جوړ کړي.</text>
+  <text key="ender.container.service_id_empty">د خدمتونو د شناسې اړتیا لري.</text>
+  <text key="ender.container.service_missing">د درخواست شوي خدمت نه ده.</text>
+  <text key="ender.container.autowire_missing">د جوړونکي د اعتیاد د واضح ترتیب اړتیا لري.</text>
+  <text key="ender.container.autowire_ambiguous">د ډیری خدمتونه د جوړونکي د اعتیاد سره مطابقت لري.</text>
+  <text key="ender.container.autowire_type_mismatch">د جوړ شوي خدمت د اړتیا ډول سره غیرمستقیم دی.</text>
+</translations>

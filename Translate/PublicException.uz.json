@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Bir qarkular bağımlılığı qoʻyadi.",
+  "ender.container.circular_alias": "Servis aliaslar bir ciklikdir.",
+  "ender.container.service_id_empty": "Bir servis identifikatori lazım.",
+  "ender.container.service_missing": "U'ziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziz",
+  "ender.container.autowire_missing": "Konstruktör bağımlılığı explicit configuration gerektirir.",
+  "ender.container.autowire_ambiguous": "Multiple servis bir constructor bağımlılığı ilə uydu.",
+  "ender.container.autowire_type_mismatch": "Bir konfiguratni servis o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz."
+}

@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Paslaugos - tai apykaitinė priklausomybė.",
+  "ender.container.circular_alias": "Paslaugos slapyvardžiai sudaro ciklą.",
+  "ender.container.service_id_empty": "Unikalus paslaugos identifikatorius.",
+  "ender.container.service_missing": "Prašoma paslauga neprieinama.",
+  "ender.container.autowire_missing": "Konstruktoriaus priklausomybei reikalinga aiški konfigūracija.",
+  "ender.container.autowire_ambiguous": "Keli paslaugos atitinka statybininko priklausomybę.",
+  "ender.container.autowire_type_mismatch": "Sukonfigūruota paslauga yra nesuderinama su jos reikalaujamu tipu."
+}

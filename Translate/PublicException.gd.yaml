@@ -1,0 +1,7 @@
+ender.container.circular_service: "Tha mi a dèanamh a 'circular dependence."
+ender.container.circular_alias: "Tha mi a dèanamh a 's cycle."
+ender.container.service_id_empty: "Tha an identifying service àm."
+ender.container.service_missing: "Tha e fìor mu dàimh, fìor mu dàimh, fìor mu dàimh."
+ender.container.autowire_missing: "A 'constructor dependence requires explicit configuration. - A 'constructor dependence requires explicit configuration."
+ender.container.autowire_ambiguous: "Multiple service match a constructor dependence."
+ender.container.autowire_type_mismatch: "A 'Service configuid is incompatible with its required type."

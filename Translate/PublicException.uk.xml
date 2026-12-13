@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Послуги формують кругову залежність.</text>
+  <text key="ender.container.circular_alias">Сервіс алюзії формує цикл.</text>
+  <text key="ender.container.service_id_empty">Необхідний ідентифікатор сервісу.</text>
+  <text key="ender.container.service_missing">Послуга, що вимагається, є недоступною.</text>
+  <text key="ender.container.autowire_missing">Конструкторська залежність вимагає чіткої конфігурації.</text>
+  <text key="ender.container.autowire_ambiguous">Кілька послуг, які відповідають конструктивній залежності.</text>
+  <text key="ender.container.autowire_type_mismatch">Настрочена послуга несумісна з необхідним типом.</text>
+</translations>

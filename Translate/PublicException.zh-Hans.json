@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "服务构成循环依赖。",
+  "ender.container.circular_alias": "服务别名组成了循环.",
+  "ender.container.service_id_empty": "需要有一个服务标识符。",
+  "ender.container.service_missing": "请求的服务无法使用。",
+  "ender.container.autowire_missing": "构建者依赖需要明确的配置.",
+  "ender.container.autowire_ambiguous": "多重服务与构建者依赖相匹配.",
+  "ender.container.autowire_type_mismatch": "配置的服务与其需要的类型不相容."
+}

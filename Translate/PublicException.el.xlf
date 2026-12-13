@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="el" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.container.circular_service" xml:space="preserve"><source>Services form a circular dependency.</source><target>Οι υπηρεσίες αποτελούν μια κυκλική εξάρτηση.</target></trans-unit>
+      <trans-unit id="ender.container.circular_alias" xml:space="preserve"><source>Service aliases form a cycle.</source><target>Τα ψευδώνυμα υπηρεσίας σχηματίζουν έναν κύκλο.</target></trans-unit>
+      <trans-unit id="ender.container.service_id_empty" xml:space="preserve"><source>A service identifier is required.</source><target>Απαιτείται αναγνωριστικό υπηρεσίας.</target></trans-unit>
+      <trans-unit id="ender.container.service_missing" xml:space="preserve"><source>The requested service is unavailable.</source><target>Η ζητούμενη υπηρεσία δεν είναι διαθέσιμη.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_missing" xml:space="preserve"><source>A constructor dependency requires explicit configuration.</source><target>Η εξάρτηση ενός κατασκευαστή απαιτεί ρητή διαμόρφωση.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_ambiguous" xml:space="preserve"><source>Multiple services match a constructor dependency.</source><target>Οι πολλαπλές υπηρεσίες ταιριάζουν με την εξάρτηση του κατασκευαστή.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_type_mismatch" xml:space="preserve"><source>A configured service is incompatible with its required type.</source><target>Μια διαμορφωμένη υπηρεσία είναι ασυμβίβαστη με τον απαιτούμενο τύπο της.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

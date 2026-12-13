@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">O nama o nama.</text>
+  <text key="ender.container.circular_alias">O nama o nama.</text>
+  <text key="ender.container.service_id_empty">O nama o nama.</text>
+  <text key="ender.container.service_missing">O nama</text>
+  <text key="ender.container.autowire_missing">O nama o nama o nama o nama</text>
+  <text key="ender.container.autowire_ambiguous">Molekula ya go ya go ya go ya go ya go ya go.</text>
+  <text key="ender.container.autowire_type_mismatch">O nama go go go go go go go go go go go go.</text>
+</translations>

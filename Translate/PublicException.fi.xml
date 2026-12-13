@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Palvelut muodostavat pyöreän riippuvuuden.</text>
+  <text key="ender.container.circular_alias">Palvelunimitykset muodostavat syklin.</text>
+  <text key="ender.container.service_id_empty">Palvelun tunniste vaaditaan.</text>
+  <text key="ender.container.service_missing">Pyydettyä palvelua ei ole saatavilla.</text>
+  <text key="ender.container.autowire_missing">Rakentajariippuvuus edellyttää selkeää konfiguraatiota.</text>
+  <text key="ender.container.autowire_ambiguous">Useat palvelut vastaavat rakentajariippuvuutta.</text>
+  <text key="ender.container.autowire_type_mismatch">Konfiguroitu palvelu on yhteensopimaton vaaditun tyypin kanssa.</text>
+</translations>

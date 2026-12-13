@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Usayizi kufuneka ubuncinane ubuncinane.</text>
+  <text key="ender.container.circular_alias">I-Service aliases iimveliso.</text>
+  <text key="ender.container.service_id_empty">isixhumanisi isixhumanisi isixhumanisi.</text>
+  <text key="ender.container.service_missing">I-Service ye-Service ye-Service ye-Service ye-Service ye-Service ye-Service ye-Service ye-Service ye-Service.</text>
+  <text key="ender.container.autowire_missing">I-constructor dependency kufuneka i-configuration ye-explicit.</text>
+  <text key="ender.container.autowire_ambiguous">Iinkcukacha ezininzi zokusetyenziswa kwe-constructor.</text>
+  <text key="ender.container.autowire_type_mismatch">I-service ye-configured ye-incompatible kunye ne-type ye-nequated.</text>
+</translations>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Þjálfun er cirkular hættu.</text>
+  <text key="ender.container.circular_alias">Þjónustu alias eru hjól.</text>
+  <text key="ender.container.service_id_empty">Það er nauðsynlegt að nota þjónustu.</text>
+  <text key="ender.container.service_missing">Sérhverfi sem er beðið er ekki í boði.</text>
+  <text key="ender.container.autowire_missing">Konstruktörur þörf á útskýrandi uppsetningu.</text>
+  <text key="ender.container.autowire_ambiguous">Mörg þjónustu samsvarar við byggingarsvæði.</text>
+  <text key="ender.container.autowire_type_mismatch">Þjónust er óþægilegt með þörfandi tegund.</text>
+</translations>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Dịch vụ tạo ra một phụ thuộc vòng tròn.</text>
+  <text key="ender.container.circular_alias">Bí danh phục vụ tạo thành một chu kỳ.</text>
+  <text key="ender.container.service_id_empty">Cần phải nhận diện dịch vụ.</text>
+  <text key="ender.container.service_missing">Dịch vụ đã yêu cầu không sẵn sàng.</text>
+  <text key="ender.container.autowire_missing">Một phụ thuộc xây dựng yêu cầu cấu hình rõ ràng.</text>
+  <text key="ender.container.autowire_ambiguous">Nhiều dịch vụ phù hợp với phụ thuộc cấu trúc.</text>
+  <text key="ender.container.autowire_type_mismatch">Một dịch vụ đã cấu hình không tương thích với kiểu cần thiết.</text>
+</translations>

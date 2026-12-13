@@ -1,0 +1,8 @@
+{
+  "ender.container.circular_service": "Услуге формирају циркуларну зависност.",
+  "ender.container.circular_alias": "Службене алиасе формирају циклус.",
+  "ender.container.service_id_empty": "Потребан је идентификатор услуге.",
+  "ender.container.service_missing": "Захтевана услуга није доступна.",
+  "ender.container.autowire_missing": "Конструкторска зависност захтева експлицитну конфигурацију.",
+  "ender.container.autowire_type_mismatch": "Конфигурисана услуга је некомпатибилна са његовим потребним типом."
+}

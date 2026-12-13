@@ -1,0 +1,8 @@
+{
+  "ender.container.circular_service": "Tuba, Tuba, Tuba.",
+  "ender.container.circular_alias": "Service aliases, a tsiklu.",
+  "ender.container.service_id_empty": "Wagagagagagagagagagagagagagagagagag",
+  "ender.container.service_missing": "The service is unavailable.",
+  "ender.container.autowire_missing": "A-constructor dependency ku ku ku ku ku ku.",
+  "ender.container.autowire_type_mismatch": "A a a a a a a a a a a a a a a a a a a a a a a a a a a a a"
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">සේවා සෘජු ප්රතිකාරයක් බවට පත් වේ.</text>
+  <text key="ender.container.circular_alias">සේවා ඇලයිස් සයික් එකක් නිර්මාණය කරයි.</text>
+  <text key="ender.container.service_id_empty">සේවා අංකයක් අවශ් ය වේ.</text>
+  <text key="ender.container.service_missing">අවශ් ය සේවය ලබා ගත නොහැකි වේ.</text>
+  <text key="ender.container.autowire_missing">ව්යාපාරික ස්වාධීනත්වය පැහැදිලි සංශෝධනය අවශ්ය වේ.</text>
+  <text key="ender.container.autowire_ambiguous">විවිධ සේවාවන් සැබෑවන්නේ ගොඩනැගිල්ලක ප්රයෝගිකත්වයයි.</text>
+  <text key="ender.container.autowire_type_mismatch">පරිගණක සේවාව අවශ්ය ආකාරයට අසාර්ථකයි.</text>
+</translations>

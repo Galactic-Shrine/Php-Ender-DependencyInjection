@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Циркулярная зависимость.</text>
+  <text key="ender.container.circular_alias">Циклының алиазсы бар.</text>
+  <text key="ender.container.service_id_empty">Услуганың идентификацияға ысул менән нужны.</text>
+  <text key="ender.container.service_missing">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда.</text>
+  <text key="ender.container.autowire_missing">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.container.autowire_ambiguous">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.container.autowire_type_mismatch">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+</translations>

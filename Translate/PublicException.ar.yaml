@@ -1,0 +1,7 @@
+ender.container.circular_service: "وتشكل الخدمات تبعية دائرية."
+ender.container.circular_alias: "تشكل أسماء مستعارة الخدمة دورة."
+ender.container.service_id_empty: "ولا بد من تحديد هوية الخدمة."
+ender.container.service_missing: "والخدمة المطلوبة غير متاحة."
+ender.container.autowire_missing: "ويتطلب الاعتماد على البناء تشكيلة واضحة."
+ender.container.autowire_ambiguous: "الخدمات المتعددة تضاهي تبعية البناء"
+ender.container.autowire_type_mismatch: "والخدمة التكوينية لا تتوافق مع نوعها المطلوب."

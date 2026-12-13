@@ -1,0 +1,7 @@
+ender.container.circular_service: "Xidmətlər səyahətli birləşdirilməsi."
+ender.container.circular_alias: "Xidmət aliasesləri bir dövrü formaq."
+ender.container.service_id_empty: "Xidmət simvoliyası tələb olunur."
+ender.container.service_missing: "İstehsal olunan xidmət mövcuddur."
+ender.container.autowire_missing: "Bir tikinti kompüter bağımlılığı açıq konfiqurasiya edir."
+ender.container.autowire_ambiguous: "Bir çox xidmətlər bir tikinti və ya təhlükəsizliyi ilə eşləşdirilir."
+ender.container.autowire_type_mismatch: "Konfiqurasiya xidməti tərəfindən uyğundur."

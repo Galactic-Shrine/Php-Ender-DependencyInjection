@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "O nama o nama.",
+  "ender.container.circular_alias": "O nama o nama.",
+  "ender.container.service_id_empty": "O nama o nama.",
+  "ender.container.service_missing": "O nama",
+  "ender.container.autowire_missing": "O nama o nama o nama o nama",
+  "ender.container.autowire_ambiguous": "Molekula ya go ya go ya go ya go ya go ya go.",
+  "ender.container.autowire_type_mismatch": "O nama go go go go go go go go go go go go."
+}

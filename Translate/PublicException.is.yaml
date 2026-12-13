@@ -1,0 +1,7 @@
+ender.container.circular_service: "Þjálfun er cirkular hættu."
+ender.container.circular_alias: "Þjónustu alias eru hjól."
+ender.container.service_id_empty: "Það er nauðsynlegt að nota þjónustu."
+ender.container.service_missing: "Sérhverfi sem er beðið er ekki í boði."
+ender.container.autowire_missing: "Konstruktörur þörf á útskýrandi uppsetningu."
+ender.container.autowire_ambiguous: "Mörg þjónustu samsvarar við byggingarsvæði."
+ender.container.autowire_type_mismatch: "Þjónust er óþægilegt með þörfandi tegund."

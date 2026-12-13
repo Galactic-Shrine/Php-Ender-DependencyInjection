@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">De tsjinst vormt in cirkulêre dependency.</text>
+  <text key="ender.container.circular_alias">Service Aliases fûn in cyklus.</text>
+  <text key="ender.container.service_id_empty">De tsjinst identifikaasje is vereist.</text>
+  <text key="ender.container.service_missing">De oanbiede tsjinst is noch oanbod.</text>
+  <text key="ender.container.autowire_missing">In konstruksje dependency krekt explicite konfiguraasje.</text>
+  <text key="ender.container.autowire_ambiguous">Multiple diensten match a constructor dependency.</text>
+  <text key="ender.container.autowire_type_mismatch">In konfigurearre tsjinst is incompatible mei it vereiste type.</text>
+</translations>

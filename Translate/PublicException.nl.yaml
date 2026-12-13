@@ -1,0 +1,7 @@
+ender.container.circular_service: "Diensten vormen een circulaire afhankelijkheid."
+ender.container.circular_alias: "Dienst aliassen vormen een cyclus."
+ender.container.service_id_empty: "Er is een dienstidentificatie vereist."
+ender.container.service_missing: "De gevraagde service is niet beschikbaar."
+ender.container.autowire_missing: "Een constructor afhankelijkheid vereist expliciete configuratie."
+ender.container.autowire_ambiguous: "Meerdere diensten komen overeen met de afhankelijkheid van een constructeur."
+ender.container.autowire_type_mismatch: "Een geconfigureerde dienst is onverenigbaar met het vereiste type."

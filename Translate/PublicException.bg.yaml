@@ -1,0 +1,7 @@
+ender.container.circular_service: "Услугите образуват кръгова зависимост."
+ender.container.circular_alias: "Служебните псевдоними образуват цикъл."
+ender.container.service_id_empty: "Изисква се идентификатор на услугата."
+ender.container.service_missing: "Заявената услуга е недостъпна."
+ender.container.autowire_missing: "Зависимостта на конструктора изисква ясна конфигурация."
+ender.container.autowire_ambiguous: "Множество услуги съвпадат със зависимостта на конструктора."
+ender.container.autowire_type_mismatch: "Конфигурираната услуга е несъвместима с изисквания тип."

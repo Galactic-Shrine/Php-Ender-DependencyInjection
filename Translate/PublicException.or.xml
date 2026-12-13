@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Straight to the Point କାମ ଦେଉନି ସଚେତନତା</text>
+  <text key="ender.container.circular_alias">Straight to the Point କାମ ଦେଉଛନ୍ତି କି ?</text>
+  <text key="ender.container.service_id_empty">କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.</text>
+  <text key="ender.container.service_missing">କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେ</text>
+  <text key="ender.container.autowire_missing">Straight to the Point କାମ ଦେଉନି ସଚେତନତା</text>
+  <text key="ender.container.autowire_ambiguous">Straight to the Point କାମ ଦେଉନି ସଚେତନତା!</text>
+  <text key="ender.container.autowire_type_mismatch">କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.</text>
+</translations>

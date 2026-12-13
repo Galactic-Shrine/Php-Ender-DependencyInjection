@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Ymchwiliad yn cael eu addyg cyffredinol.</text>
+  <text key="ender.container.circular_alias">Ymchwiliad yn cael eu cyklus.</text>
+  <text key="ender.container.service_id_empty">Mae&#x27;r gwasanaeth yn cael ei ddefnyddio.</text>
+  <text key="ender.container.service_missing">Mae&#x27;r cwsmeriaid yn cael ei ddefnyddio yn y cwsmeriaid.</text>
+  <text key="ender.container.autowire_missing">Mae&#x27;r dependencies constructor yn cael ei wneud yn y configureu ac yn cael ei wneud.</text>
+  <text key="ender.container.autowire_ambiguous">Mae&#x27;r cwsmeriaid yn cael ei ddefnyddio ar gyfer y cwsmeriaid.</text>
+  <text key="ender.container.autowire_type_mismatch">Mae&#x27;r cwsmeriaid yn cael ei ddefnyddio yn y cwsmeriaid yn cael ei ddefnyddio yn y cwsmeriaid.</text>
+</translations>

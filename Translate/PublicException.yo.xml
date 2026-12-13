@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Awọn iṣẹ ti wa ni a circular dependency.</text>
+  <text key="ender.container.circular_alias">Iṣakoso aliaasi ti wa ni a ciklus.</text>
+  <text key="ender.container.service_id_empty">O ti wa ni a iṣẹ ID.</text>
+  <text key="ender.container.service_missing">Awọn iṣẹ ti o ti wa ni ibamu.</text>
+  <text key="ender.container.autowire_missing">Iṣakoso ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a.</text>
+  <text key="ender.container.autowire_ambiguous">Ọpọlọpọ awọn iṣẹ ti wa ni ibamu pẹlu a constructor dependency.</text>
+  <text key="ender.container.autowire_type_mismatch">Awọn iṣẹ ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a.</text>
+</translations>

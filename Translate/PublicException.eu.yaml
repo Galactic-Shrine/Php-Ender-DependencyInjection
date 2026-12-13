@@ -1,0 +1,7 @@
+ender.container.circular_service: "Zerbitzuek mendekotasun zirkularra osatzen dute."
+ender.container.circular_alias: "Zerbitzu-aliasek ziklo bat osatzen dute."
+ender.container.service_id_empty: "Zerbitzu-identifikatzaile bat behar da."
+ender.container.service_missing: "Eskatutako zerbitzua ez dago eskuragarri."
+ender.container.autowire_missing: "Konstruktorearen mendekotasunak konfigurazio zehatza eskatzen du."
+ender.container.autowire_ambiguous: "Hainbat zerbitzuk bat egiten dute konstruktorearen mendekotasunarekin."
+ender.container.autowire_type_mismatch: "Konfiguratutako zerbitzua ez da bateragarria behar den motarekin."

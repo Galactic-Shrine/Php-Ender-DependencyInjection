@@ -1,0 +1,7 @@
+ender.container.circular_service: "서비스 형태는 원형 의존성입니다."
+ender.container.circular_alias: "서비스 aliases는 주기를 형성합니다."
+ender.container.service_id_empty: "서비스 식별자가 필요합니다."
+ender.container.service_missing: "요청된 서비스는 사용할 수 없습니다."
+ender.container.autowire_missing: "constructor Dependency는 명시된 윤곽을 요구합니다."
+ender.container.autowire_ambiguous: "다중 서비스는 constructor 의존성 일치합니다."
+ender.container.autowire_type_mismatch: "설정된 서비스는 필수 입력 유형과 호환됩니다."

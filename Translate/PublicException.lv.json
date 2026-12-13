@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Pakalpojumi veido apļveida atkarību.",
+  "ender.container.circular_alias": "Servisa pseidonīmi veido ciklu.",
+  "ender.container.service_id_empty": "Ir vajadzīgs pakalpojuma identifikators.",
+  "ender.container.service_missing": "Pieprasītais pakalpojums nav pieejams.",
+  "ender.container.autowire_missing": "Konstruktora atkarībai nepieciešama skaidra konfigurācija.",
+  "ender.container.autowire_ambiguous": "Vairāki pakalpojumi atbilst konstruktoru atkarībai.",
+  "ender.container.autowire_type_mismatch": "Konfigurēts serviss nav savietojams ar nepieciešamo tipu."
+}

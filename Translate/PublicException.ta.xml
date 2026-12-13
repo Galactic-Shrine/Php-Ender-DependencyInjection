@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">ஆங்கிலத்தில் Circular Dependency என்பார்கள்.</text>
+  <text key="ender.container.circular_alias">சேவை அலகுகள் ஒரு சுழற்சியை உருவாக்குகிறது.</text>
+  <text key="ender.container.service_id_empty">ஒரு சேவை அடையாளம் தேவைப்படுகிறது.</text>
+  <text key="ender.container.service_missing">தேவையான சேவை கிடைக்கவில்லை.</text>
+  <text key="ender.container.autowire_missing">ஒரு கட்டமைப்பாளர் பொறுப்பு தெளிவான கட்டமைப்பு தேவை.</text>
+  <text key="ender.container.autowire_ambiguous">பல்வேறு சேவைகள் ஒரு கட்டமைப்பாளர் பொறுப்பு ஒப்பிடுகிறது.</text>
+  <text key="ender.container.autowire_type_mismatch">ஒரு கட்டமைக்கப்பட்ட சேவை அதன் தேவையான வகை பொருந்தாது.</text>
+</translations>

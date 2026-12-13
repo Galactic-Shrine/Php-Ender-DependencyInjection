@@ -1,0 +1,7 @@
+ender.container.circular_service: "Layanan membentuk ketergantungan melingkar."
+ender.container.circular_alias: "Layanan alias membentuk siklus."
+ender.container.service_id_empty: "Pengenal layanan diperlukan."
+ender.container.service_missing: "Layanan yang diminta tidak tersedia."
+ender.container.autowire_missing: "Ketergantungan konstruktor memerlukan konfigurasi eksplisit."
+ender.container.autowire_ambiguous: "Multiple services match a constructor dependensi."
+ender.container.autowire_type_mismatch: "Sebuah layanan yang dikonfigurasi tidak kompatibel dengan tipe yang dibutuhkan."

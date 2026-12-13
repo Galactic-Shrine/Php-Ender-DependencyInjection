@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Layanan ngentuk ketergantungan sirkular.",
+  "ender.container.circular_alias": "Alias layanan ngentuk siklus.",
+  "ender.container.service_id_empty": "Iki perlu identifikasi layanan.",
+  "ender.container.service_missing": "Layanan sing dipenuhi iku ora tidak tersedia.",
+  "ender.container.autowire_missing": "A ketergantungan konstruktor perlu konfigurasi eksplisit.",
+  "ender.container.autowire_ambiguous": "Pelbagai layanan separe ketergantungan konstruktor.",
+  "ender.container.autowire_type_mismatch": "Layanan konfiguri iku tidak kompatibel karo tipe sing dikehendaki."
+}

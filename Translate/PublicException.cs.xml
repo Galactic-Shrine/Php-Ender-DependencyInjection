@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Služby tvoří kruhovou závislost.</text>
+  <text key="ender.container.circular_alias">Přezdívky služeb tvoří cyklus.</text>
+  <text key="ender.container.service_id_empty">Požaduje se identifikátor služby.</text>
+  <text key="ender.container.service_missing">Požadovaná služba není k dispozici.</text>
+  <text key="ender.container.autowire_missing">Závislost na konstruktérech vyžaduje výslovnou konfiguraci.</text>
+  <text key="ender.container.autowire_ambiguous">Vícenásobné služby se shodují se závislostí konstruktérů.</text>
+  <text key="ender.container.autowire_type_mismatch">Nakonfigurovaná služba je nekompatibilní se svým požadovaným typem.</text>
+</translations>

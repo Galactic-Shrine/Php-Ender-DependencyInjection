@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "I-Service kuyinto isikhumba lokushisa.",
+  "ender.container.circular_alias": "I-Service Aliases kuyinto i-cycle.",
+  "ender.container.service_id_empty": "I-Service ID isicelo.",
+  "ender.container.service_missing": "I-Service ye-Service ye-Service ye-Service ye-Service ye-Service ye-Service ye-Service ye-Service ye-Service.",
+  "ender.container.autowire_missing": "I-constructor dependency kuquka inkqubo esisekelo.",
+  "ender.container.autowire_ambiguous": "I-Multiple Services ayikeza i-Constructor isikhwama.",
+  "ender.container.autowire_type_mismatch": "I-service ye-configured kuyinto isikhwama nge-type ye-nequited."
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Pakalpojumi veido apļveida atkarību.</text>
+  <text key="ender.container.circular_alias">Servisa pseidonīmi veido ciklu.</text>
+  <text key="ender.container.service_id_empty">Ir vajadzīgs pakalpojuma identifikators.</text>
+  <text key="ender.container.service_missing">Pieprasītais pakalpojums nav pieejams.</text>
+  <text key="ender.container.autowire_missing">Konstruktora atkarībai nepieciešama skaidra konfigurācija.</text>
+  <text key="ender.container.autowire_ambiguous">Vairāki pakalpojumi atbilst konstruktoru atkarībai.</text>
+  <text key="ender.container.autowire_type_mismatch">Konfigurēts serviss nav savietojams ar nepieciešamo tipu.</text>
+</translations>

@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Usayizi kuhlanganise lokushisa lokushisa.",
+  "ender.container.circular_alias": "I-Service Aliases kuyinto i-cycle.",
+  "ender.container.service_id_empty": "Kuhlolwe kulungile nge-Service ID.",
+  "ender.container.service_missing": "Iwebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi",
+  "ender.container.autowire_missing": "I-constructor dependency kufuneka ukunakekelwa ku-konfiguration.",
+  "ender.container.autowire_ambiguous": "Usayizi ezininzi kulinganiswa ku-constructor dependency.",
+  "ender.container.autowire_type_mismatch": "Iwebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi"
+}

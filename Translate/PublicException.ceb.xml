@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Ang mga serbisyo mao ang mga cirkular dependency.</text>
+  <text key="ender.container.circular_alias">Ang Service Aliases mao ang usa ka cycle.</text>
+  <text key="ender.container.service_id_empty">Ang usa ka Service Identifier mao ang kinahanglan.</text>
+  <text key="ender.container.service_missing">Ang serbisyo sa pag-usap sa pag-usap sa pag-usap.</text>
+  <text key="ender.container.autowire_missing">Ang konstrutor nga dependency nag-awa ang eksplicit configuration.</text>
+  <text key="ender.container.autowire_ambiguous">Ang mga serbisyo mao ang usa ka konstrutor dependency.</text>
+  <text key="ender.container.autowire_type_mismatch">Ang usa ka configured service mao ang incompatible sa usa ka kinahanglanon nga tip.</text>
+</translations>

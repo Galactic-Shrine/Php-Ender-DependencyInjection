@@ -1,0 +1,7 @@
+ender.container.circular_service: "Layanan mangrupikeun hiji ketergantungan sirkular."
+ender.container.circular_alias: "Diwangun ku hiji siklus."
+ender.container.service_id_empty: "Anjeun kudu hiji identitas jasa."
+ender.container.service_missing: "Layanan anu diminta teu tersedia."
+ender.container.autowire_missing: "A konstruktor dependence kudu konfigurasi eksplisit."
+ender.container.autowire_ambiguous: "Multi-service cocok hiji dependensi konstruktor."
+ender.container.autowire_type_mismatch: "Layanan konfiguran teu kompatibel jeung tipe nu dikehendaki."

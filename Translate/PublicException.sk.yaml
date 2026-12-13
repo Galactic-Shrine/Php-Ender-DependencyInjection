@@ -1,0 +1,7 @@
+ender.container.circular_service: "Služby tvoria kruhovú závislosť."
+ender.container.circular_alias: "Servisné prezývky tvoria cyklus."
+ender.container.service_id_empty: "Vyžaduje sa identifikátor služby."
+ender.container.service_missing: "Požadovaná služba nie je dostupná."
+ender.container.autowire_missing: "Závislosť od konštruktéra si vyžaduje explicitnú konfiguráciu."
+ender.container.autowire_ambiguous: "Viaceré služby zodpovedajú závislosti konštruktéra."
+ender.container.autowire_type_mismatch: "Nakonfigurovaná služba nie je zlučiteľná s požadovaným typom."

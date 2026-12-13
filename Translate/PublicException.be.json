@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Узнагароджанне — гэта круглая залежнасць.",
+  "ender.container.circular_alias": "Свіслач для археолага - сапраўдны цикл.",
+  "ender.container.service_id_empty": "Для гэтага трэба атрымаць сервіс-ідэнтыфікацыю.",
+  "ender.container.service_missing": "Запрашаныя паслугі не даступныя.",
+  "ender.container.autowire_missing": "Заснавальнік забяспечвае вызначную канфігурацыю.",
+  "ender.container.autowire_ambiguous": "Многія паслугі адпавядаюць залежнасці будаўніцтва.",
+  "ender.container.autowire_type_mismatch": "Яго выкарыстоўваюць банкі для правядзення міжнародных валютных аперацый."
+}

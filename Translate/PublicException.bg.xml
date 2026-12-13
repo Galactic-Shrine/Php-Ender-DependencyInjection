@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Услугите образуват кръгова зависимост.</text>
+  <text key="ender.container.circular_alias">Служебните псевдоними образуват цикъл.</text>
+  <text key="ender.container.service_id_empty">Изисква се идентификатор на услугата.</text>
+  <text key="ender.container.service_missing">Заявената услуга е недостъпна.</text>
+  <text key="ender.container.autowire_missing">Зависимостта на конструктора изисква ясна конфигурация.</text>
+  <text key="ender.container.autowire_ambiguous">Множество услуги съвпадат със зависимостта на конструктора.</text>
+  <text key="ender.container.autowire_type_mismatch">Конфигурираната услуга е несъвместима с изисквания тип.</text>
+</translations>

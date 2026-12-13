@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Digg, digg, digg, digg.</text>
+  <text key="ender.container.circular_alias">Service Aliases bi bi cycle.</text>
+  <text key="ender.container.service_id_empty">Digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg</text>
+  <text key="ender.container.service_missing">Digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg</text>
+  <text key="ender.container.autowire_missing">Buur-dependence va ka konfigure.</text>
+  <text key="ender.container.autowire_type_mismatch">Digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg</text>
+</translations>

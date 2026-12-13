@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Кызматтар тегерек көз карандылыкты түзөт.</text>
+  <text key="ender.container.circular_alias">Кызмат көрсөтүү псевдонимдери циклди түзөт.</text>
+  <text key="ender.container.service_id_empty">Кызматтын идентификатору талап кылынат.</text>
+  <text key="ender.container.service_missing">Сураныч менен берилген кызмат жеткиликтүү эмес.</text>
+  <text key="ender.container.autowire_missing">Конструкторго көз карандылык ачык конфигурацияны талап кылат.</text>
+  <text key="ender.container.autowire_ambiguous">Бир нече кызматтар конструкторго көз карандылыкка дал келет.</text>
+  <text key="ender.container.autowire_type_mismatch">Конфигурацияланган кызмат анын талап кылынган түрү менен шайкеш келбейт.</text>
+</translations>

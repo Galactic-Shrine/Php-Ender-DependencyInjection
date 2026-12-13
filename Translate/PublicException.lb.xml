@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">D&#x27;Services bilden eng cirkulär Abhängegkeet.</text>
+  <text key="ender.container.circular_alias">De Service Alias bilden eng Zyklus.</text>
+  <text key="ender.container.service_id_empty">Et gëtt e Service Identifier gemaach.</text>
+  <text key="ender.container.service_missing">Déi gebraucht Service ass ongeféier.</text>
+  <text key="ender.container.autowire_missing">A Constructor-Dependenz erfordert explicit Konfiguratioun.</text>
+  <text key="ender.container.autowire_ambiguous">Multiple Service mat engem Constructor-Dependenz.</text>
+  <text key="ender.container.autowire_type_mismatch">A konfiguréiert Service ass incompatibel mat sengem gewäschte Typ.</text>
+</translations>

@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Huduma zinaunda utegemezi wa mzunguko.",
+  "ender.container.circular_alias": "Huduma za ziada zinaunda mzunguko.",
+  "ender.container.service_id_empty": "Utambulisho wa huduma unahitajika.",
+  "ender.container.service_missing": "Huduma ya maombi haipatikani.",
+  "ender.container.autowire_missing": "Uendelezaji wa ujenzi unahitaji usanidi wazi.",
+  "ender.container.autowire_ambiguous": "Huduma nyingi zinalingana na utegemezi wa ujenzi.",
+  "ender.container.autowire_type_mismatch": "Huduma iliyosanidiwa hailingani na aina yake inayohitajika."
+}

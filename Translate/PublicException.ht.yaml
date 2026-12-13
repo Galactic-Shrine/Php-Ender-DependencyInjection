@@ -1,0 +1,7 @@
+ender.container.circular_service: "Sèvis yo forme yon depènasyon sirkular."
+ender.container.circular_alias: "sèvis alias yo forme yon sikòl."
+ender.container.service_id_empty: "Yon sèvis ID se bezwen."
+ender.container.service_missing: "Sèvis ou te pa disponib."
+ender.container.autowire_missing: "Yon konfigirasyon konstrikasyon bezwen konfigirasyon eksplisite."
+ender.container.autowire_ambiguous: "Multipl sèvis se pa yon konstrikè depann."
+ender.container.autowire_type_mismatch: "Yon sèvis konfigure se incompatib ak kalite li yo bezwen."

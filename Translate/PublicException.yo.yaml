@@ -1,0 +1,7 @@
+ender.container.circular_service: "Awọn iṣẹ ti wa ni a circular dependency."
+ender.container.circular_alias: "Iṣakoso aliaasi ti wa ni a ciklus."
+ender.container.service_id_empty: "O ti wa ni a iṣẹ ID."
+ender.container.service_missing: "Awọn iṣẹ ti o ti wa ni ibamu."
+ender.container.autowire_missing: "Iṣakoso ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a."
+ender.container.autowire_ambiguous: "Ọpọlọpọ awọn iṣẹ ti wa ni ibamu pẹlu a constructor dependency."
+ender.container.autowire_type_mismatch: "Awọn iṣẹ ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a."

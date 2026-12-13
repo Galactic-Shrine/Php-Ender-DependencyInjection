@@ -1,0 +1,7 @@
+ender.container.circular_service: "Керіктің өңдеуге өңдеуге өңдеуге өңдеу."
+ender.container.circular_alias: "Ауыз мен цикл бар."
+ender.container.service_id_empty: "Ауыздан тұрады сервіс-идентификатор."
+ender.container.service_missing: "Қазіргі таңда жабдықтар қызмет көрсетуге болады."
+ender.container.autowire_missing: "Қазіргі таңда бүкіл әлемдегі конфессиялар мен конфессиялар мен конфессиялар мен конфессиялар бар."
+ender.container.autowire_ambiguous: "Көңілді сергітерлік әндер шыққан."
+ender.container.autowire_type_mismatch: "Қазіргі таңда бүкіл әлемде өте көп айтылады."

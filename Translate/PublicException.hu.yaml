@@ -1,0 +1,7 @@
+ender.container.circular_service: "A szolgáltatások körkörös függőséget képeznek."
+ender.container.circular_alias: "A szolgáltatási álnevek egy ciklust alkotnak."
+ender.container.service_id_empty: "A szolgáltatás azonosítója szükséges."
+ender.container.service_missing: "A kért szolgáltatás nem elérhető."
+ender.container.autowire_missing: "A konstruktor-függőség kifejezett konfigurációt igényel."
+ender.container.autowire_ambiguous: "Többszörös szolgáltatás megfelel a konstruktor függőségének."
+ender.container.autowire_type_mismatch: "A beállított szolgáltatás nem egyeztethető össze az előírt típussal."

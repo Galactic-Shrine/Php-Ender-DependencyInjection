@@ -1,0 +1,7 @@
+ender.container.circular_service: "Los servicios formen una dependencia circular."
+ender.container.circular_alias: "El serviciu aliaes forma un ciclu."
+ender.container.service_id_empty: "Un identificador de serviciu ye necesariu."
+ender.container.service_missing: "El serviciu solicitáu nun ye disponible."
+ender.container.autowire_missing: "Una dependencia constructora requieren una configuración explícita."
+ender.container.autowire_ambiguous: "La variedá de servicios coincide con una dependencia constructora."
+ender.container.autowire_type_mismatch: "Un serviciu configuráu ye incompatible col so tipu necesariu."

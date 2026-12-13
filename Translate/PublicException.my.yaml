@@ -1,0 +1,7 @@
+ender.container.circular_service: "အဆိုပါဝန်ဆောင်မှုတစ်ခု circular dependence ဖြစ်ပါသည်."
+ender.container.circular_alias: "အဆိုပါ Service Aliases အဆိုပါ Circle ကိုအဖြစ်အဆင်ပြီ။"
+ender.container.service_id_empty: "အဆိုပါ Service Identifier ကိုလိုအပ်ပါသည်။"
+ender.container.service_missing: "အဆိုပါ requested service အဆိုပါ requested service အဆိုပါ requested service အဆိုပါ requested service အဆိုပါ requested service အဆိုပါ requested service အဆိုပါ requested service"
+ender.container.autowire_missing: "အဆိုပါ Constructor အခြေခံအခြေခံအခြေခံအခြေခံအခြေခံအခြေခံအခြေခံအခြေခံအခြေခံအခြေခံ"
+ender.container.autowire_ambiguous: "အဆိုပါ Multiple Services တစ်ဦး Constructor ကိုအခြေခံအဖြစ်ပါတယ်."
+ender.container.autowire_type_mismatch: "အဆိုပါ configured service ကိုအလိုအပ်သောအမျိုးအစားနှင့်အတူ incompatible ဖြစ်ပါသည်။"

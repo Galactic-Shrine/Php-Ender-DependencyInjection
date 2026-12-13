@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "সার্কুলার নির্ভরতার মাধ্যমে সেবা করা।",
+  "ender.container.circular_alias": "একটি চক্রের অনুরূপ সার্ভিস।",
+  "ender.container.service_id_empty": "একটি সার্ভিস সনাক্তকারী প্রয়োজন।",
+  "ender.container.service_missing": "অনুরোধ করা পরিসেবা উপলব্ধ নয়।",
+  "ender.container.autowire_missing": "একটি কাঠামোর নির্ভরতার জন্য সুনির্দিষ্ট কনফিগারেশন প্রয়োজন ।",
+  "ender.container.autowire_ambiguous": "একাধিক সার্ভিস একটি কারিগর নির্ভরতার সাথে মিল রাখে।",
+  "ender.container.autowire_type_mismatch": "কনফিগার করা পরিসেবাটি প্রয়োজনীয় ধরনের সাথে সুসংগত নয়।"
+}

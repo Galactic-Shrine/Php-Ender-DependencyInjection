@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Les services forment une dépendance circulaire.</text>
+  <text key="ender.container.circular_alias">Les alias de services forment un cycle.</text>
+  <text key="ender.container.service_id_empty">Un identifiant de service est requis.</text>
+  <text key="ender.container.service_missing">Le service demandé est indisponible.</text>
+  <text key="ender.container.autowire_missing">Une dépendance du constructeur exige une configuration explicite.</text>
+  <text key="ender.container.autowire_ambiguous">Plusieurs services correspondent à une dépendance du constructeur.</text>
+  <text key="ender.container.autowire_type_mismatch">Un service configuré ne correspond pas au type requis.</text>
+</translations>

@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "सेवा एक सर्कल निर्भरता हो ।",
+  "ender.container.circular_alias": "सेवा एलियास एक चक्र बनाउनुपर्छ ।",
+  "ender.container.service_id_empty": "सेवाको पहचानको आवश्यकता छ ।",
+  "ender.container.service_missing": "अनुरोधित सेवा उपलब्ध छैन ।",
+  "ender.container.autowire_missing": "निर्माता निर्भरताको स्पष्ट संरचना आवश्यक छ।",
+  "ender.container.autowire_ambiguous": "बहुआयामी सेवा एक निर्माता निर्भरता छ।",
+  "ender.container.autowire_type_mismatch": "एक अनुकूलित सेवा अनिवार्य प्रकारका साथ असंगत छ।"
+}

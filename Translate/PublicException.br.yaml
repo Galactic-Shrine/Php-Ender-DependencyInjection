@@ -1,0 +1,7 @@
+ender.container.circular_service: "D'Argent, e se forme e dependenci cirkular."
+ender.container.circular_alias: "Sa' e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e"
+ender.container.service_id_empty: "Un service identifier e' e' e' e' e' e' e' e' e."
+ender.container.service_missing: "D'un service qu'e e e e e e e e e e e e e e e e e e e e e e"
+ender.container.autowire_missing: "Un constructor dependency requires explicite configuration."
+ender.container.autowire_ambiguous: "Multifunkservice eco a constructor dependency."
+ender.container.autowire_type_mismatch: "Un service is incompatible with its required type. - Un service is incompatible with its required type."

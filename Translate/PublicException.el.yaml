@@ -1,0 +1,7 @@
+ender.container.circular_service: "Οι υπηρεσίες αποτελούν μια κυκλική εξάρτηση."
+ender.container.circular_alias: "Τα ψευδώνυμα υπηρεσίας σχηματίζουν έναν κύκλο."
+ender.container.service_id_empty: "Απαιτείται αναγνωριστικό υπηρεσίας."
+ender.container.service_missing: "Η ζητούμενη υπηρεσία δεν είναι διαθέσιμη."
+ender.container.autowire_missing: "Η εξάρτηση ενός κατασκευαστή απαιτεί ρητή διαμόρφωση."
+ender.container.autowire_ambiguous: "Οι πολλαπλές υπηρεσίες ταιριάζουν με την εξάρτηση του κατασκευαστή."
+ender.container.autowire_type_mismatch: "Μια διαμορφωμένη υπηρεσία είναι ασυμβίβαστη με τον απαιτούμενο τύπο της."

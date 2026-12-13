@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Dịch vụ tạo ra một phụ thuộc vòng tròn.",
+  "ender.container.circular_alias": "Bí danh phục vụ tạo thành một chu kỳ.",
+  "ender.container.service_id_empty": "Cần phải nhận diện dịch vụ.",
+  "ender.container.service_missing": "Dịch vụ đã yêu cầu không sẵn sàng.",
+  "ender.container.autowire_missing": "Một phụ thuộc xây dựng yêu cầu cấu hình rõ ràng.",
+  "ender.container.autowire_ambiguous": "Nhiều dịch vụ phù hợp với phụ thuộc cấu trúc.",
+  "ender.container.autowire_type_mismatch": "Một dịch vụ đã cấu hình không tương thích với kiểu cần thiết."
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">үйлчилгээ нь циркулярно уусан байх болно.</text>
+  <text key="ender.container.circular_alias">үйлчилгээний алиас нь цикл бий болгодог.</text>
+  <text key="ender.container.service_id_empty">Үнэгүй үйлчилгээний идентификатор хэрэгтэй.</text>
+  <text key="ender.container.service_missing">Загвартай үйлчилгээ хангахгүй.</text>
+  <text key="ender.container.autowire_missing">Конструкторын арилжаа нь explicit configuration шаарддаг.</text>
+  <text key="ender.container.autowire_ambiguous">Олон үйлчилгээ нь constructor-ийн хэрэгцээтэй байдаг.</text>
+  <text key="ender.container.autowire_type_mismatch">Конфигурируулсан үйлчилгээ нь тэдний шаардлагагүй төрөл нь суулгах болно.</text>
+</translations>

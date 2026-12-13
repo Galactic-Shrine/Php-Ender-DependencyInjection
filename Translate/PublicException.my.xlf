@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="my" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.container.circular_service" xml:space="preserve"><source>Services form a circular dependency.</source><target>အဆိုပါဝန်ဆောင်မှုတစ်ခု circular dependence ဖြစ်ပါသည်.</target></trans-unit>
+      <trans-unit id="ender.container.circular_alias" xml:space="preserve"><source>Service aliases form a cycle.</source><target>အဆိုပါ Service Aliases အဆိုပါ Circle ကိုအဖြစ်အဆင်ပြီ။</target></trans-unit>
+      <trans-unit id="ender.container.service_id_empty" xml:space="preserve"><source>A service identifier is required.</source><target>အဆိုပါ Service Identifier ကိုလိုအပ်ပါသည်။</target></trans-unit>
+      <trans-unit id="ender.container.service_missing" xml:space="preserve"><source>The requested service is unavailable.</source><target>အဆိုပါ requested service အဆိုပါ requested service အဆိုပါ requested service အဆိုပါ requested service အဆိုပါ requested service အဆိုပါ requested service အဆိုပါ requested service</target></trans-unit>
+      <trans-unit id="ender.container.autowire_missing" xml:space="preserve"><source>A constructor dependency requires explicit configuration.</source><target>အဆိုပါ Constructor အခြေခံအခြေခံအခြေခံအခြေခံအခြေခံအခြေခံအခြေခံအခြေခံအခြေခံအခြေခံ</target></trans-unit>
+      <trans-unit id="ender.container.autowire_ambiguous" xml:space="preserve"><source>Multiple services match a constructor dependency.</source><target>အဆိုပါ Multiple Services တစ်ဦး Constructor ကိုအခြေခံအဖြစ်ပါတယ်.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_type_mismatch" xml:space="preserve"><source>A configured service is incompatible with its required type.</source><target>အဆိုပါ configured service ကိုအလိုအပ်သောအမျိုးအစားနှင့်အတူ incompatible ဖြစ်ပါသည်။</target></trans-unit>
+    </body>
+  </file>
+</xliff>

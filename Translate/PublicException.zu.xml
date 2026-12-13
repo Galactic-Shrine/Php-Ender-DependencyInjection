@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">I-Service kuyinto isikhumba lokushisa.</text>
+  <text key="ender.container.circular_alias">I-Service Aliases kuyinto i-cycle.</text>
+  <text key="ender.container.service_id_empty">I-Service ID isicelo.</text>
+  <text key="ender.container.service_missing">I-Service ye-Service ye-Service ye-Service ye-Service ye-Service ye-Service ye-Service ye-Service ye-Service.</text>
+  <text key="ender.container.autowire_missing">I-constructor dependency kuquka inkqubo esisekelo.</text>
+  <text key="ender.container.autowire_ambiguous">I-Multiple Services ayikeza i-Constructor isikhwama.</text>
+  <text key="ender.container.autowire_type_mismatch">I-service ye-configured kuyinto isikhwama nge-type ye-nequited.</text>
+</translations>

@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "( ۱ - کر ۱۵ : ۵۸ ) اِس کے علاوہ اَور بھی بہت سے بہن‌بھائی اِس بات پر یقین رکھتے ہیں کہ یہوواہ خدا اُن کی مدد کرے گا ۔",
+  "ender.container.circular_alias": "خدمتی نظام ایک چکر بن جاتا ہے ۔",
+  "ender.container.service_id_empty": "ایک سروس شناخت کنندہ مطلوب ہے۔",
+  "ender.container.service_missing": "درخواست‌نامہ غیرضروری ہے ۔",
+  "ender.container.autowire_missing": "اِس کے لئے ضروری ہے کہ آپ اپنے بچے کو اچھی طرح سے رکھیں ۔",
+  "ender.container.autowire_ambiguous": "متعدد خدمات ایک ترکیبی اکائی سے ملتی جلتی ہیں.",
+  "ender.container.autowire_type_mismatch": "اِس کے لئے ضروری ہے کہ آپ اُس کی خدمت کریں ۔"
+}

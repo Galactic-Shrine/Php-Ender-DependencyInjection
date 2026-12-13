@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Dienstleistungen bilden eine zirkuläre Abhängigkeit.</text>
+  <text key="ender.container.circular_alias">Service-Aliase bilden einen Zyklus.</text>
+  <text key="ender.container.service_id_empty">Ein Service Identifier ist erforderlich.</text>
+  <text key="ender.container.service_missing">Der angeforderte Service ist nicht verfügbar.</text>
+  <text key="ender.container.autowire_missing">Eine Konstruktorabhängigkeit erfordert eine explizite Konfiguration.</text>
+  <text key="ender.container.autowire_ambiguous">Mehrere Dienste passen zu einer Konstruktorabhängigkeit.</text>
+  <text key="ender.container.autowire_type_mismatch">Ein konfigurierter Dienst ist mit dem erforderlichen Typ nicht kompatibel.</text>
+</translations>

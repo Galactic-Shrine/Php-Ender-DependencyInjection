@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ml" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.container.circular_service" xml:space="preserve"><source>Services form a circular dependency.</source><target>സേവനം ഒരു ചുവർഷക അളവ് സൃഷ്ടിക്കുന്നു.</target></trans-unit>
+      <trans-unit id="ender.container.circular_alias" xml:space="preserve"><source>Service aliases form a cycle.</source><target>സേവനം എലിയസ് ഒരു cycle സൃഷ്ടിക്കുന്നു.</target></trans-unit>
+      <trans-unit id="ender.container.service_id_empty" xml:space="preserve"><source>A service identifier is required.</source><target>ഒരു സേവനം ID ആവശ്യമാണ്.</target></trans-unit>
+      <trans-unit id="ender.container.service_missing" xml:space="preserve"><source>The requested service is unavailable.</source><target>ആവശ്യമായ സേവനം ലഭ്യമല്ല.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_missing" xml:space="preserve"><source>A constructor dependency requires explicit configuration.</source><target>നിർമ്മാതാക്കളുടെ വിവിധ ഘടകങ്ങൾ വ്യക്തമായ നിർമ്മാതാക്കളുടെ നിർമ്മാണം ആവശ്യമാണ്.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_ambiguous" xml:space="preserve"><source>Multiple services match a constructor dependency.</source><target>പല സേവനങ്ങളും ഒരു constructor dependency ആയിരിക്കും.</target></trans-unit>
+      <trans-unit id="ender.container.autowire_type_mismatch" xml:space="preserve"><source>A configured service is incompatible with its required type.</source><target>ഒരു കമ്പ്യൂട്ടർ സേവനം ആവശ്യമായ തരം അംഗീകരിക്കുന്നില്ല.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

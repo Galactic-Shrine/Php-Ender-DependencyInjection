@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Usługi tworzą kolistą zależność.</text>
+  <text key="ender.container.circular_alias">Pseudonimy serwisowe tworzą cykl.</text>
+  <text key="ender.container.service_id_empty">Wymagany jest identyfikator usługi.</text>
+  <text key="ender.container.service_missing">Żądana usługa jest niedostępna.</text>
+  <text key="ender.container.autowire_missing">Zależność konstruktora wymaga wyraźnej konfiguracji.</text>
+  <text key="ender.container.autowire_ambiguous">Wiele usług pasuje do zależności konstruktora.</text>
+  <text key="ender.container.autowire_type_mismatch">Konfigurowana usługa jest niezgodna z wymaganym typem.</text>
+</translations>

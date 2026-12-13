@@ -1,0 +1,7 @@
+ender.container.circular_service: "Tjänster bildar ett cirkulärt beroende."
+ender.container.circular_alias: "Service aliases bildar en cykel."
+ender.container.service_id_empty: "En serviceidentifierare krävs."
+ender.container.service_missing: "Den begärda tjänsten är otillgänglig."
+ender.container.autowire_missing: "En konstruktionsberoende kräver explicit konfiguration."
+ender.container.autowire_ambiguous: "Flera tjänster matchar ett konstruktörsberoende."
+ender.container.autowire_type_mismatch: "En konfigurerad tjänst är oförenlig med den typ som krävs."

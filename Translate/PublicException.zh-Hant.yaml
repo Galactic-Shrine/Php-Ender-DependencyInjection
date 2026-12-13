@@ -1,0 +1,7 @@
+ender.container.circular_service: "服務是循环的依赖."
+ender.container.circular_alias: "服務化名會形成一個周期."
+ender.container.service_id_empty: "有需要的服務身份證。"
+ender.container.service_missing: "需要的服務已無法提供。"
+ender.container.autowire_missing: "建構相依需要外觀相接相。"
+ender.container.autowire_ambiguous: "有多重服務相匹配的建構者依賴。"
+ender.container.autowire_type_mismatch: "有設定的服務同需要的類型不相容。"

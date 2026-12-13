@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "خدمت هڪ چرچيءَ جي انحصار آهي.",
+  "ender.container.circular_alias": "خدمت جي آيلائس هڪ چرچ کي تشکیل ڏيندا آهن.",
+  "ender.container.service_id_empty": "خدمت جي شناخت جي ضرورت آهي.",
+  "ender.container.service_missing": "طلب ڪرڻ جي خدمت نه آهي.",
+  "ender.container.autowire_missing": "هڪ سازگار انحصار واضح ترتیب جي ضرورت آهي.",
+  "ender.container.autowire_ambiguous": "ڪيترائي خدمت هڪ سازگار انڪار سان مطابقت رکندا آهن.",
+  "ender.container.autowire_type_mismatch": "هڪ خدمت جي ضرورت جي نوعي سان مطابقت نه رکندو آهي."
+}

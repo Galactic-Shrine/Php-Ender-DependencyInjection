@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">ការផ្តល់សេវាកម្មគឺជាការបញ្ជាទូទៅ។</text>
+  <text key="ender.container.circular_alias">សាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យ</text>
+  <text key="ender.container.service_id_empty">ការផ្តល់ជូនសេវាកម្មគឺជាការគាំទ្រ។</text>
+  <text key="ender.container.service_missing">ការផ្តល់សេវាកម្មដែលត្រូវការមិនអាចរកបាន។</text>
+  <text key="ender.container.autowire_missing">ការរចនាសម្ព័ន្ធការរចនាសម្ព័ន្ធគួរតែមានការរចនាសម្ព័ន្ធគួរតែមានការរចនាសម្ព័ន្ធពិសេស។</text>
+  <text key="ender.container.autowire_ambiguous">ការសេវាកម្មផ្សេងទៀតគឺជាការបញ្ជាការរចនាសម្ព័ន្ធនៃការរចនាសម្ព័ន្ធមួយ។</text>
+  <text key="ender.container.autowire_type_mismatch">ការផ្តល់សេវាកម្មដែលត្រូវបានបំណងគឺមិនគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការគ្មានការ។</text>
+</translations>

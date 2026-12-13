@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Agbiruk iti Circular Dependency.",
+  "ender.container.circular_alias": "Agbiruk iti agbiruk iti ciclo.",
+  "ender.container.service_id_empty": "Agbiruk iti Service Identifier.",
+  "ender.container.service_missing": "Ti maysa ket maysa a pagarigan ket ni Eliezer a nakaitalkan ti maysa a pagarigan.",
+  "ender.container.autowire_missing": "Agbiruk iti konstruktor nga dependency ket maysa a konfiguración a eksplicit.",
+  "ender.container.autowire_ambiguous": "Agbiruk iti addiction a constructor.",
+  "ender.container.autowire_type_mismatch": "Ti maysa a pagsasaritaan dagitoy ket kinunana iti incompatible to its required type."
+}

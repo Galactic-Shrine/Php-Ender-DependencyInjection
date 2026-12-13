@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Teenused moodustavad ringsõltuvuse.</text>
+  <text key="ender.container.circular_alias">Teenuse varjunimed moodustavad tsükli.</text>
+  <text key="ender.container.service_id_empty">Nõutav on teenuse identifikaator.</text>
+  <text key="ender.container.service_missing">Soovitud teenus ei ole kättesaadav.</text>
+  <text key="ender.container.autowire_missing">Konstruktori sõltuvus nõuab selget konfiguratsiooni.</text>
+  <text key="ender.container.autowire_ambiguous">Mitmed teenused vastavad konstruktori sõltuvusele.</text>
+  <text key="ender.container.autowire_type_mismatch">Konfigureeritud teenus ei sobi kokku selle nõutud tüübiga.</text>
+</translations>

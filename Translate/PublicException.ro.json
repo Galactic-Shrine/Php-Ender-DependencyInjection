@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "Serviciile formează o dependenţă circulară.",
+  "ender.container.circular_alias": "Nume false de serviciu formează un ciclu.",
+  "ender.container.service_id_empty": "Este necesar un identificator de serviciu.",
+  "ender.container.service_missing": "Serviciul solicitat nu este disponibil.",
+  "ender.container.autowire_missing": "O dependenţă de constructori necesită configurare explicită.",
+  "ender.container.autowire_ambiguous": "Mai multe servicii se potrivesc cu o dependenţă de constructori.",
+  "ender.container.autowire_type_mismatch": "Un serviciu configurat este incompatibil cu tipul său necesar."
+}

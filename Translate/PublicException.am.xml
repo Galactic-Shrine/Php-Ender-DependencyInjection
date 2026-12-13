@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">የቴክኖሎጂዎች የክክክልል የክክክልል የክክክልል የክክክልል</text>
+  <text key="ender.container.circular_alias">የቴክኒካዊ የቴክኒካዊ የቴክኒካዊ የቴክኒካዊ የቴክኒካዊ የቴክኒካዊ የቴክኒካዊ የቴክኒካዊ የቴክኒካዊ የቴክኒካዊ</text>
+  <text key="ender.container.service_id_empty">የንግድ ማረጋገጫ ማረጋገጫ ይፈልጋሉ.</text>
+  <text key="ender.container.service_missing">የፈጠራ አገልግሎት አይችልም.</text>
+  <text key="ender.container.autowire_missing">አንድ አምራቾች አጠቃቀም የተወሰነ መዋቅር ያስፈልጋል.</text>
+  <text key="ender.container.autowire_ambiguous">ብዙ አገልግሎቶች አንድ አምራቾች የተመሠረተ ነው.</text>
+  <text key="ender.container.autowire_type_mismatch">አንድ የተመሠረተ አገልግሎት በፈጠራ አይነት ጋር የሚፈልጉ ነው.</text>
+</translations>

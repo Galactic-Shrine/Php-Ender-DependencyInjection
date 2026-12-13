@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">Керіктің өңдеуге өңдеуге өңдеуге өңдеу.</text>
+  <text key="ender.container.circular_alias">Ауыз мен цикл бар.</text>
+  <text key="ender.container.service_id_empty">Ауыздан тұрады сервіс-идентификатор.</text>
+  <text key="ender.container.service_missing">Қазіргі таңда жабдықтар қызмет көрсетуге болады.</text>
+  <text key="ender.container.autowire_missing">Қазіргі таңда бүкіл әлемдегі конфессиялар мен конфессиялар мен конфессиялар мен конфессиялар бар.</text>
+  <text key="ender.container.autowire_ambiguous">Көңілді сергітерлік әндер шыққан.</text>
+  <text key="ender.container.autowire_type_mismatch">Қазіргі таңда бүкіл әлемде өте көп айтылады.</text>
+</translations>

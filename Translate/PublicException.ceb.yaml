@@ -1,0 +1,7 @@
+ender.container.circular_service: "Ang mga serbisyo mao ang mga cirkular dependency."
+ender.container.circular_alias: "Ang Service Aliases mao ang usa ka cycle."
+ender.container.service_id_empty: "Ang usa ka Service Identifier mao ang kinahanglan."
+ender.container.service_missing: "Ang serbisyo sa pag-usap sa pag-usap sa pag-usap."
+ender.container.autowire_missing: "Ang konstrutor nga dependency nag-awa ang eksplicit configuration."
+ender.container.autowire_ambiguous: "Ang mga serbisyo mao ang usa ka konstrutor dependency."
+ender.container.autowire_type_mismatch: "Ang usa ka configured service mao ang incompatible sa usa ka kinahanglanon nga tip."

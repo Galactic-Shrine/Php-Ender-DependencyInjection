@@ -1,0 +1,7 @@
+ender.container.circular_service: "Usoro na-akpọ ụkwụ na-akpọ ụkwụ na-akpọ ụkwụ."
+ender.container.circular_alias: "Service aliases na-eme ka a usoro."
+ender.container.service_id_empty: "Ọ bụrụ na ị na-enye ọrụ ID."
+ender.container.service_missing: "Ọ bụrụ na ị na-ekwu ọrụ bụghị na-ekwu."
+ender.container.autowire_missing: "Ọ bụrụ na ị na-ekwu ị na-ekwu ị na-ekwu ị na-ekwu ị na-ekwu."
+ender.container.autowire_ambiguous: "Multiple ọrụ dị ka a constructor ọgwụgwụ."
+ender.container.autowire_type_mismatch: "A na-akpọ ọrụ bụ na-akpọ na-akpọ na-akpọ na-akpọ na-akpọ na-akpọ."

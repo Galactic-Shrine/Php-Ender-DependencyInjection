@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.container.circular_service">หน่วยงานบริการสร้างความสัมพันธ์แบบวงกลม</text>
+  <text key="ender.container.circular_alias">นามแฝงบริการประกอบเป็นวงจร</text>
+  <text key="ender.container.service_id_empty">ต้องการตัวระบุบริการ</text>
+  <text key="ender.container.service_missing">ไม่มีบริการที่ร้องขอมา</text>
+  <text key="ender.container.autowire_missing">การเชื่อมโยงของสิ่งอํานวยความสะดวก ต้องการการปรับแต่งโดยตรง</text>
+  <text key="ender.container.autowire_ambiguous">บริการหลายรายการตรงกับสิ่งเชื่อมโยงของสิ่งก่อสร้าง</text>
+  <text key="ender.container.autowire_type_mismatch">บริการที่ปรับแต่งแล้วไม่เข้ากันกับชนิดของมัน</text>
+</translations>

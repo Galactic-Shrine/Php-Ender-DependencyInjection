@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "സേവനം ഒരു ചുവർഷക അളവ് സൃഷ്ടിക്കുന്നു.",
+  "ender.container.circular_alias": "സേവനം എലിയസ് ഒരു cycle സൃഷ്ടിക്കുന്നു.",
+  "ender.container.service_id_empty": "ഒരു സേവനം ID ആവശ്യമാണ്.",
+  "ender.container.service_missing": "ആവശ്യമായ സേവനം ലഭ്യമല്ല.",
+  "ender.container.autowire_missing": "നിർമ്മാതാക്കളുടെ വിവിധ ഘടകങ്ങൾ വ്യക്തമായ നിർമ്മാതാക്കളുടെ നിർമ്മാണം ആവശ്യമാണ്.",
+  "ender.container.autowire_ambiguous": "പല സേവനങ്ങളും ഒരു constructor dependency ആയിരിക്കും.",
+  "ender.container.autowire_type_mismatch": "ഒരു കമ്പ്യൂട്ടർ സേവനം ആവശ്യമായ തരം അംഗീകരിക്കുന്നില്ല."
+}

@@ -1,0 +1,9 @@
+{
+  "ender.container.circular_service": "D'Services bilden eng cirkulär Abhängegkeet.",
+  "ender.container.circular_alias": "De Service Alias bilden eng Zyklus.",
+  "ender.container.service_id_empty": "Et gëtt e Service Identifier gemaach.",
+  "ender.container.service_missing": "Déi gebraucht Service ass ongeféier.",
+  "ender.container.autowire_missing": "A Constructor-Dependenz erfordert explicit Konfiguratioun.",
+  "ender.container.autowire_ambiguous": "Multiple Service mat engem Constructor-Dependenz.",
+  "ender.container.autowire_type_mismatch": "A konfiguréiert Service ass incompatibel mat sengem gewäschte Typ."
+}
